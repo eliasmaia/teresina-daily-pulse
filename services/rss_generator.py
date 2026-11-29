@@ -48,7 +48,7 @@ def _load_recent_episodes(episodes_dir: Path, limit: int) -> list[dict[str, Any]
 def _append_episode_item(channel: ET.Element, episode: dict[str, Any], base_url: str) -> None:
     item = ET.SubElement(channel, "item")
 
-    ET.SubElement(item, "item").text = str(episode.get("episode_title", ""))
+    ET.SubElement(item, "title").text = str(episode.get("episode_title", ""))
     ET.SubElement(item, "description").text = _build_episode_description(episode)
     ET.SubElement(item, "pubDate").text = _format_pub_date(episode['published_at'])
 
