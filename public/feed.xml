@@ -16,28 +16,28 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
-      <item>Teresina Daily Pulse: Operação Cartão Fantasma, Nova Rota Portuária e o Tricampeonato no Karatê</item>
-      <description>Teresina Daily Pulse: Operação Cartão Fantasma, Nova Rota Portuária e o Tricampeonato no Karatê
+      <title>Teresina Daily Pulse: A morte de Antônio Quaresma, altas temperaturas em Oeiras e os destaques deste sábado</title>
+      <description>Teresina Daily Pulse: A morte de Antônio Quaresma, altas temperaturas em Oeiras e os destaques deste sábado
 
 Destaques desta edição:
-- [Segurança] Incêndio em apartamento na zona Sul deixa uma pessoa ferida (Morada Nova)
-- [Segurança] Operação Cartão Fantasma cumpre mandados contra esquema de golpes cibernéticos (Teresina)
-- [Infraestrutura] Prefeitura de Picos divulga plano de contingência com mapeamento de áreas de risco (Picos)
-- [Infraestrutura] DNIT reforça bloqueio na BR-343 e prevê liberação de viaduto para dezembro (Dirceu)
-- [Cidade] Estudante piauiense Amanda Raquel conquista tricampeonato brasileiro de karatê (Teresina)
-- [Economia] Porto Piauí articula rota regular de cabotagem com Santa Catarina (Luís Correia)
-- [Segurança] Família cobra justiça após morte de passageiro vítima de acidente com ônibus (Vale Quem Tem)
-- [Segurança] Motorista é condenado a mais de oito anos de prisão por homicídio em trânsito (Angical do Piauí)
-- [Cidade] Comércio de Teresina registra forte movimentação durante a Black Friday (Teresina)
-- [Segurança] Dupla é presa suspeita de latrocínio contra idoso na zona rural (Parnaíba)</description>
-      <pubDate>Sat, 28 Nov 2026 10:00:37 +0000</pubDate>
+- [Segurança] Duas pessoas são assassinadas e adolescente fica ferido no Piauí (Floriano)
+- [Economia] El Niño: Ministro anuncia ações a agricultores do Piauí diante da seca e prevê compra de grãos (Teresina)
+- [Cidade] Fotógrafo e artista plástico Antônio Quaresma morre aos 73 anos (Teresina)
+- [Cidade] FestLuso encerra neste final de semana com os espetáculos no PI (Teresina)
+- [Economia] Black Friday movimenta R$ 5,45 bi no comércio eletrônico brasileiro (Teresina)
+- [Política] MEC avalia ampliar Pé-de-Meia no EJA para alunos de até 29 anos (Teresina)
+- [Cidade] Município do Piauí lidera pelo 3º dia maior temperatura do Brasil (Oeiras)
+- [Saúde] Mpox: Piauí tem 8 casos suspeitos e 4 confirmados; 832 doses de vacina já foram aplicadas (Teresina)
+- [Segurança] Mulher morre após passar mal depois de harmonização glútea; polícia investiga (Parnaíba)
+- [Segurança] Filha se despede de cabo da PM que morreu em Teresina (Teresina)</description>
+      <pubDate>Sun, 29 Nov 2026 01:09:19 +0000</pubDate>
       <guid isPermaLink="false">teresina-daily-2026-11-28</guid>
-      <enclosure url="https://eliasmaia.github.io/teresina-daily-pulse/episode/teresina-daily-2026-11-28.mp3" length="1039680" type="audio/mpeg" />
+      <enclosure url="https://eliasmaia.github.io/teresina-daily-pulse/episode/teresina-daily-2026-11-28.mp3" length="1166688" type="audio/mpeg" />
       <itunes:author>Teresina Daily Pulse</itunes:author>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <item>Teresina Daily Pulse: Novos casos de Mpox, interdição na BR-343 e recorde mundial no esporte</item>
+      <title>Teresina Daily Pulse: Novos casos de Mpox, interdição na BR-343 e recorde mundial no esporte</title>
       <description>Teresina Daily Pulse: Novos casos de Mpox, interdição na BR-343 e recorde mundial no esporte
 
 Destaques desta edição:
@@ -60,7 +60,7 @@ Destaques desta edição:
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <item>Teresina Daily Pulse – Quinta, 26 de novembro de 2026</item>
+      <title>Teresina Daily Pulse – Quinta, 26 de novembro de 2026</title>
       <description>Teresina Daily Pulse – Quinta, 26 de novembro de 2026
 
 Destaques desta edição:
@@ -80,7 +80,7 @@ Destaques desta edição:
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <item>Teresina Daily Pulse: Reforma da Previdência, Mudança na Posse e Operações Policiais no Piauí</item>
+      <title>Teresina Daily Pulse: Reforma da Previdência, Mudança na Posse e Operações Policiais no Piauí</title>
       <description>Teresina Daily Pulse: Reforma da Previdência, Mudança na Posse e Operações Policiais no Piauí
 
 Destaques desta edição:
@@ -99,7 +99,7 @@ Destaques desta edição:
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <item>Teresina Daily Pulse – Segurança, Saúde e Cultura em foco nesta terça, 24/11/2026</item>
+      <title>Teresina Daily Pulse – Segurança, Saúde e Cultura em foco nesta terça, 24/11/2026</title>
       <description>Teresina Daily Pulse – Segurança, Saúde e Cultura em foco nesta terça, 24/11/2026
 
 Destaques desta edição:
@@ -118,7 +118,7 @@ Destaques desta edição:
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <item>Teresina Daily Pulse – Segunda‑feira, 23 de novembro de 2026</item>
+      <title>Teresina Daily Pulse – Segunda‑feira, 23 de novembro de 2026</title>
       <description>Teresina Daily Pulse – Segunda‑feira, 23 de novembro de 2026
 
 Destaques desta edição:
@@ -138,7 +138,7 @@ Destaques desta edição:
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <item>Teresina Daily Pulse: Alerta de tempestade, condenações no litoral e novidades no esporte local</item>
+      <title>Teresina Daily Pulse: Alerta de tempestade, condenações no litoral e novidades no esporte local</title>
       <description>Teresina Daily Pulse: Alerta de tempestade, condenações no litoral e novidades no esporte local
 
 Destaques desta edição:
@@ -158,7 +158,7 @@ Destaques desta edição:
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <item>Teresina Daily Pulse: Desemprego no Piauí, Alerta de Tempestades e Destaques do Esporte e Cidadania</item>
+      <title>Teresina Daily Pulse: Desemprego no Piauí, Alerta de Tempestades e Destaques do Esporte e Cidadania</title>
       <description>Teresina Daily Pulse: Desemprego no Piauí, Alerta de Tempestades e Destaques do Esporte e Cidadania
 
 Destaques desta edição:
