@@ -1,0 +1,108 @@
+{
+  "guid": "teresina-daily-2026-11-29",
+  "published_at": "2026-11-29T07:00:39.708380-03:00",
+  "episode_title": "Teresina Daily Pulse: Calor recorde em Oeiras, despedida de Antônio Quaresma e destaques de segurança e cultura no Piauí",
+  "mp3_filename": "teresina-daily-2026-11-29.mp3",
+  "file_size_bytes": 1189152,
+  "audio_script": "Olá, ouvinte! Seja bem-vindo ao Teresina Daily Pulse deste domingo, 29 de novembro de 2026. Vamos agora aos principais fatos que movimentam o Piauí e o cenário nacional nesta manhã. Começamos com a segurança pública. O 3º Batalhão da Polícia Militar registrou uma manhã violenta na cidade de Floriano, no interior do Piauí, com dois homicídios e um adolescente ferido por disparos de arma de fogo nos bairros Catumbi e Zoonoses. O adolescente foi socorrido pelo Serviço de Atendimento Móvel de Urgência e encaminhado ao Hospital Tibério Nunes. Ainda na segurança, a Polícia Civil do Piauí confirmou o indiciamento de um homem pelo crime de injúria racial contra a jornalista Ângela Bispo, apresentadora da TV Clube, após comentários ofensivos publicados no Instagram em outubro. Em Parnaíba, a Delegacia de Homicídios e Proteção à Pessoa investiga a morte de Renata Alves dos Santos, de 39 anos, ocorrida após complicações decorrentes de um procedimento estético em uma clínica localizada no bairro João XXIII. Na capital, familiares e amigos prestaram as últimas homenagens e sepultaram neste sábado, no Cemitério São Judas Tadeu, no bairro São Cristóvão, Zona Leste de Teresina, o corpo do cabo da Polícia Militar do Piauí Fábio Fernando Rodrigues Lima, que faleceu vítima de um infarto após dias internado no Hospital de Urgência de Teresina. No cenário da saúde pública, o painel epidemiológico aponta que o Piauí registra quatro casos confirmados e oito suspeitos de mpox, com todas as ocorrências concentradas em Teresina, enquanto centenas de doses de vacina já foram aplicadas. Em luto, a cultura piauiense perdeu o fotógrafo, artista plástico e professor aposentado da Universidade Federal do Piauí Antônio Quaresma de Sousa Filho, que faleceu aos 73 anos no Hospital São Marcos, em Teresina, em decorrência de um câncer no esôfago. Natural de Campo Maior, ele deixa um legado expressivo nas artes visuais. Em pauta de infraestrutura e serviços públicos, o prédio da antiga cadeia pública de Elesbão Veloso foi transformado e inaugurado como a Casa da Cultura Hermes Vieira, projeto apoiado pela Secretaria da Cultura do Piauí para fomentar a formação artística no município. Na agenda cultural da capital, o Festival Internacional de Teatro e das Artes dos Países de Língua Portuguesa encerra sua programação neste domingo com apresentações que movimentam praças e teatros locais. No clima e agricultura, o município de Oeiras manteve-se pelo terceiro dia consecutivo na liderança do ranking das maiores temperaturas do Brasil, registrando 40,3 graus na última medição do Instituto Nacional de Meteorologia. Diante da estiagem e dos impactos do fenômeno El Niño, o Ministério do Desenvolvimento Agrário anunciou em Teresina a liberação de recursos federais voltados à agricultura familiar e à garantia de abastecimento de grãos no estado. Por fim, na economia e educação nacional, a Black Friday de 2026 movimentou mais de cinco bilhões de reais no comércio eletrônico brasileiro, enquanto o Ministério da Educação avalia a ampliação do programa Pé-de-Meia para estudantes do ensino de jovens e adultos de até 29 anos a partir do próximo ano. Continuamos acompanhando todas as atualizações ao longo do dia. Obrigado pela sua companhia e até o próximo boletim.",
+  "segments": [
+    {
+      "category": "Segurança",
+      "location": "Floriano",
+      "headline": "Floriano registra homicídios e adolescente ferido em bairros do município",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Teresina",
+      "headline": "Governo Federal anuncia ações contra os impactos do El Niño na agricultura familiar do Piauí",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Falece aos 73 anos o fotógrafo e artista plástico Antônio Quaresma",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Festival Internacional FestLuso encerra programação neste domingo com espetáculos",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Elesbão Veloso",
+      "headline": "Antiga cadeia pública de Elesbão Veloso é transformada na Casa da Cultura Hermes Vieira",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Teresina",
+      "headline": "Comércio eletrônico brasileiro movimenta bilhões durante a Black Friday de 2026",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Teresina",
+      "headline": "Ministério da Educação avalia ampliação do programa Pé-de-Meia para estudantes do EJA",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Oeiras",
+      "headline": "Município de Oeiras lidera pela terceira vez consecutiva o ranking de maior temperatura do Brasil",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Teresina",
+      "headline": "Secretaria registra casos de mpox no estado com foco em Teresina",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Parnaíba",
+      "headline": "Polícia investiga morte de mulher após procedimento estético em clínica no bairro João XXIII",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina",
+      "headline": "Corpo de cabo da Polícia Militar é sepultado no bairro São Cristóvão na Zona Leste",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina",
+      "headline": "Polícia Civil indicia homem por crime de injúria racial contra jornalista Ângela Bispo",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
