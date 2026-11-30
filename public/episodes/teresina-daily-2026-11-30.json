@@ -1,0 +1,84 @@
+{
+  "guid": "teresina-daily-2026-11-30",
+  "published_at": "2026-11-30T07:00:44.831479-03:00",
+  "episode_title": "Teresina Daily Pulse – 30 de novembro de 2026: Segurança, Moradia e Trágicos Acidentes",
+  "mp3_filename": "teresina-daily-2026-11-30.mp3",
+  "file_size_bytes": 1430352,
+  "audio_script": "Bom dia, ouvintes do Teresina Daily Pulse. Hoje é segunda-feira, 30 de novembro de 2026, e vamos ao resumo dos fatos que marcaram a nossa região nas últimas 24 horas. Começamos com uma tragédia na zona rural de Amarante. Na manhã de domingo, 29, um homem de 56 anos, identificado como Clenilton Pereira da Silva, sofreu uma descarga elétrica próximo à sua casa, na comunidade Saco dos Melos, e morreu no local. A Polícia Militar do Piauí encontrou a vítima do lado de fora do imóvel, sem lesões externas aparentes, e informou que a falta de energia teria levado o homem a subir em uma escada para tentar resolver o problema. \n\nNa capital, um caso delicado foi registrado na zona sul de Teresina. Uma criança de oito anos foi encontrada sozinha em uma rua e levada pelo Conselho Tutelar. A menina contou que a mãe a expulsou de casa, alegando que precisava buscar “outra vida” por causa dos maus-tratos e abusos sexuais que sofria do pai. O caso agora está sob investigação da Delegacia de Proteção à Criança e ao Adolescente. \n\nPassando para o espaço urbano, o Parque Matias Matos, no bairro Mocambinho, está enfrentando sérios problemas de conservação. As lagoas foram invadidas por aguapés, equipamentos esportivos e de lazer estão danificados, o playground está sem brinquedos e a sede administrativa apresenta falhas estruturais. A Superintendência de Desenvolvimento Urbano do Norte anunciou ações de limpeza e um projeto de revitalização para devolver ao público a qualidade do local. \n\nEm âmbito habitacional, o Governo Federal assinou nesta segunda-feira novos contratos para a construção de 1.414 unidades habitacionais no Piauí, dentro do programa Minha Casa, Minha Vida. A cerimônia contou com a presença do governador Wellington Dias e ocorreu na sede da Superintendência Regional da Caixa Econômica Federal, em Teresina, reforçando o esforço de ampliar a oferta de moradia popular no estado. \n\nNa região metropolitana, a Polícia Militar de Altos realizou a Operação Protetor das Divisas e prendeu um homem suspeito de tráfico de drogas, apreendendo mais de 700 porções de entorpecentes no Residencial Primavera III. A ação demonstra a continuidade das investigações contra o tráfico na zona norte do estado. \n\nAinda na pauta de segurança, Campo Maior registrou um homicídio a tiros na madrugada de domingo. Carlos Alberto Benício dos Santos, de 44 anos, conhecido como “De Menor”, foi alvejado por dois homens encapuzados que invadiram sua residência no bairro Cariri enquanto ele dormia. O 15º Batalhão da Polícia Militar confirmou o uso de espingarda calibre 12. \n\nUm acidente grave na BR-222, no município de Brasileira, tirou a vida de uma mulher de 64 anos e deixou três feridos, entre eles uma criança de três anos. A vítima e a criança eram passageiros de um carro conduzido por um homem de 43 anos. A Polícia Rodoviária Federal suspeita que o veículo tenha colidido com um objeto na rodovia. O corpo foi removido pelo Instituto de Medicina Legal. \n\nNo campo da educação e emprego, a Universidade Estadual do Piauí abriu inscrições para um cadastro reserva com bolsas de R$ 2,5 mil mensais, destinadas a quatro funções no Núcleo de Educação a Distância. As vagas são para técnicos de apoio em programação, tecnologia da informação e apoio administrativo, com jornada de 30 horas semanais e atuação presencial em Teresina. \n\nEncerramos com um acidente em Água Branca, no sul do estado. Uma mulher identificada como Ana Paula Batista dos Santos morreu após a motocicleta em que estava colidir com um cavalo. Duas mulheres que estavam na moto e o condutor do animal ficaram feridos e foram atendidos pelo SAMU. \n\nEssas foram as principais notícias de hoje. Fiquem atentos às atualizações e cuidem da sua segurança. Até a próxima edição do Teresina Daily Pulse.",
+  "segments": [
+    {
+      "category": "Segurança",
+      "location": "Amarante",
+      "headline": "Homem morre ao sofrer descarga elétrica na zona rural de Amarante",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Zona Sul de Teresina",
+      "headline": "Criança de 8 anos é resgatada e relata abusos familiares",
+      "sources": [
+        "G1 Piauí",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Mocambinho, Teresina",
+      "headline": "Parque Matias Matos apresenta lagoas com aguapés e estruturas danificadas; SDU anuncia revitalização",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Teresina",
+      "headline": "Governo federal assina contratos para construção de 1.414 moradias no Piauí",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Altos",
+      "headline": "Polícia Militar prende suspeito de tráfico e apreende mais de 700 porções de drogas",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Campo Maior",
+      "headline": "Homem é morto a tiros enquanto dormia no bairro Cariri",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Brasileira",
+      "headline": "Acidente na BR-222 deixa mulher morta e três feridos, entre eles criança de três anos",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Teresina",
+      "headline": "Seleção com bolsa de R$ 2,5 mil abre inscrições para cadastro reserva na UESPI",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Água Branca",
+      "headline": "Mulher morre após colisão entre moto e cavalo; duas pessoas ficam feridas",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
