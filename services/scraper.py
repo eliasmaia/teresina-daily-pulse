@@ -152,23 +152,11 @@ def get_cidade_verde_news(limit: int = NEWS_PER_SOURCE) -> list[dict[str, str]]:
 
 
 def get_g1_piaui_news(limit: int = NEWS_PER_SOURCE) -> list[dict[str, str]]:
-    return _scrape_by_pattern(
-        source_name="G1 Piauí", 
-        page_url="https://g1.globo.com/pi/piaui/", 
-        base_url="https://g1.globo.com", 
-        pattern=G1_URL_PATTERN, 
-        limit=limit
-    )
+    return _scrape_by_pattern(source_name="G1 Piauí", page_url="https://g1.globo.com/pi/piaui/", base_url="https://g1.globo.com", pattern=G1_URL_PATTERN, limit=limit)
 
 
 def get_clube_news(limit: int = NEWS_PER_SOURCE) -> list[dict[str, str]]:
-    return _scrape_by_pattern(
-        source_name="Portal Clube News", 
-        page_url="https://www.portalclubenews.com/", 
-        base_url="https://www.portalclubenews.com", 
-        pattern=CLUBE_NEWS_URL_PATTERN, 
-        limit=limit
-    )
+    return _scrape_by_pattern(source_name="Portal Clube News", page_url="https://www.portalclubenews.com/", base_url="https://www.portalclubenews.com", pattern=CLUBE_NEWS_URL_PATTERN, limit=limit)
 
 
 def get_all_teresina_news() -> list[dict[str, str]]:
