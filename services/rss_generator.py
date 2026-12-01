@@ -55,7 +55,7 @@ def _append_episode_item(channel: ET.Element, episode: dict[str, Any], base_url:
     guid = ET.SubElement(item, "guid", isPermaLink="false")
     guid.text = str(episode.get("guid", episode.get("mp3_filename", "")))
 
-    mp3_url = f"{base_url}/episode/{episode['mp3_filename']}"
+    mp3_url = f"{base_url}/episodes/{episode['mp3_filename']}"
     file_size = str(int(episode.get("file_size_bytes", 0)))
     ET.SubElement(item, "enclosure", url=mp3_url, length=file_size, type="audio/mpeg")
 
@@ -110,4 +110,3 @@ def update_podcast_rss(episodes_dir: str = "public/episodes", feed_path: str = "
     rss_tree.write(target_feed, encoding="utf-8", xml_declaration=True)
 
     return str(target_feed)
-
