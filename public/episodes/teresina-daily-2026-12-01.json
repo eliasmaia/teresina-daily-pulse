@@ -1,0 +1,92 @@
+{
+  "guid": "teresina-daily-2026-12-01",
+  "published_at": "2026-12-01T07:00:45.894194-03:00",
+  "episode_title": "Teresina Daily Pulse: Piauí registra novos casos de Mpox, River-PI inicia preparação para 2027 e destaques de segurança e justiça no estado",
+  "mp3_filename": "teresina-daily-2026-12-01.mp3",
+  "file_size_bytes": 1151280,
+  "audio_script": "Olá, muito bom dia para você que nos acompanha nesta terça-feira, 1 de dezembro de 2026. Começa agora o Teresina Daily Pulse, trazendo um panorama completo com as principais notícias de Teresina e de todo o estado do Piauí. Vamos aos destaques de hoje. Começando pela área de segurança e justiça, o Tribunal de Justiça do Piauí remarcou para esta terça-feira, às 9h, no Fórum da Comarca de Itainópolis, o julgamento de quatro acusados de participação na morte de Antônio Costa da Silva e na tentativa de homicídio contra Luisa Ferreira de Carvalho Costa, em dezembro de 2015, na zona rural de Isaías Coelho. Ainda no cenário policial, na cidade de Parnaíba, litoral do estado, o corpo de um homem foi encontrado boiando no Rio Igaraçu na manhã de ontem. O Corpo de Bombeiros foi acionado por moradores e a Polícia Militar acompanha o caso. Em Picos, na região do bairro São Vicente, um homem foi morto a tiros próximo à sua residência. A Polícia Militar do Piauí informou que a principal linha de investigação aponta para um suposto acerto de contas. Já em Teresina, uma auxiliar administrativa denunciou à Polícia Civil o abandono de cães e gatos em uma casa no Residencial Paulo de Tarso, na região da Santa Maria da Codipi, Zona Norte da capital. Os animais pertenceriam a um investigado preso no final de maio. Na área de infraestrutura e gestão municipal, a Prefeitura de Parnaíba publicou o edital do concurso público para a Guarda Civil Municipal, oferecendo 25 vagas imediatas e formação de cadastro de reserva para outras 75, com remuneração inicial prevista em mais de cinco mil reais. Falando sobre economia e tributos, a Procuradoria-Geral do Estado esclareceu que o Piauí cumpre a Lei Federal número 14.300 de 2022 e que não há cobrança de custos, taxas ou tributos estaduais sobre a geração de energia solar excedente no estado. No campo da saúde pública, o painel epidemiológico do Ministério da Saúde confirmou um novo caso de Mpox no Piauí, elevando para cinco o total de pacientes diagnosticados no estado em 2026. O caso mais recente é de um jovem de 26 anos, morador do município de Altos. A Secretaria Estadual da Saúde acompanha o monitoramento. Por outro lado, o Centro de Hematologia e Hemoterapia do Piauí registrou um aumento de 37 por cento nas doações de sangue neste ano, destacando também a importância do banco de doadores com fenótipos raros no estado. Movimentando o esporte local, o River-PI apresentou na tarde de ontem o seu elenco e a comissão técnica para a temporada 2027. A atividade aconteceu no Centro de Treinamento Afrânio Nunes, no bairro Portal da Alegria, zona Sul de Teresina, marcando o início da preparação do Galo Carijó para o Campeonato Piauiense. E para fechar com solidariedade, o calendário de corrida de rua do Piauí se uniu ao projeto Natal Prateado da TV Cidade Verde para mobilizar atletas na arrecadação de cestas básicas que vão beneficiar abrigos de idosos durante a Etapa Verão do Circuito das Estações, que será realizada neste domingo em Teresina. Continue com a nossa programação. Tenham todos uma excelente terça-feira.",
+  "segments": [
+    {
+      "category": "Segurança",
+      "location": "Parnaíba",
+      "headline": "Corpo de homem é encontrado boiando no Rio Igaraçu",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Isaías Coelho",
+      "headline": "Julgamento de acusados de homicídio e tentativa de morte a sogra ocorre nesta terça-feira",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Teresina",
+      "headline": "PGE esclarece que não há cobrança de tributos sobre energia solar no Piauí",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Parnaíba",
+      "headline": "Prefeitura de Parnaíba lança edital para Guarda Municipal com salário de R$ 5,1 mil",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Altos",
+      "headline": "Jovem de 26 anos de Altos é o quinto caso confirmado de Mpox no Piauí",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "River-PI apresenta elenco e comissão técnica para a temporada 2027 no Portal da Alegria",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Circuito de corrida de rua se une ao projeto Natal Prateado para arrecadar alimentos",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Teresina",
+      "headline": "Hemopi registra aumento de 37% em doações de sangue e destaca banco de doadores raros",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Picos",
+      "headline": "Homem é morto a tiros próximo de casa no bairro São Vicente",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina",
+      "headline": "Denúncia aponta abandono de cães e gatos após prisão de tutor no Residencial Paulo de Tarso",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
