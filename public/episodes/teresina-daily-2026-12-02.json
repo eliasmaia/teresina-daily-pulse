@@ -1,0 +1,86 @@
+{
+  "guid": "teresina-daily-2026-12-02",
+  "published_at": "2026-12-02T07:00:42.917204-03:00",
+  "episode_title": "Teresina Daily Pulse: Investimentos em Teresina, 14º salário na educação e saúde em destaque nesta quarta-feira",
+  "mp3_filename": "teresina-daily-2026-12-02.mp3",
+  "file_size_bytes": 1122912,
+  "audio_script": "Olá, muito bom dia para você que nos acompanha nesta quarta-feira, 2 de dezembro de 2026. Chega ao ar mais uma edição do Teresina Daily Pulse, trazendo um resumo completo dos principais fatos que movimentam a capital e o estado do Piauí. Vamos aos destaques de hoje. Começando pela educação, o governador Rafael Fonteles anunciou a ampliação histórica do pagamento do décimo quarto salário para todos os profissionais que atuam nas quinhentas e oitenta e cinco escolas da rede estadual de ensino. A premiação, que antes era restrita a unidades com metas atingidas no Ideb, agora contempla professores e servidores administrativos de toda a rede. Na saúde pública da capital, a Fundação Municipal de Saúde iniciou a realização de cirurgias bariátricas pelo Sistema Único de Saúde. A ação faz parte do programa Agora Tem Especialistas, do Governo Federal, viabilizando uma parceria inédita com o Hospital Santa Maria. A primeira cirurgia foi realizada no último domingo em uma paciente de vinte e nove anos que aguardava na fila de espera. Já na gestão municipal, o prefeito Silvio Mendes apresentou o planejamento para o próximo ano. Cerca de trezentos e quarenta e dois milhões de reais devem ser investidos pela Prefeitura de Teresina em ações nas zonas urbana e rural ao longo de 2027, com recursos destinados às Superintendências de Desenvolvimento Urbano e de Desenvolvimento Rural. Em segurança e justiça, um caso de grande repercussão na comarca de Alto Longá caminha para o Tribunal do Júri. Quase dez anos após a morte do empresário Raimundo Nonato Ibiapina Moura, o julgamento do acusado foi marcado para o próximo dia nove de dezembro. Enquanto isso, em Teresina, a Delegacia de Proteção à Criança e ao Adolescente acompanha o caso da menina de oito anos encontrada sozinha na Zona Sul. O pai da criança, investigado por abandono, estupro de vulnerável e maus-tratos, recebeu liberdade provisória, enquanto o Conselho Tutelar aponta o histórico de vulnerabilidade da família. Ainda na área de fiscalização, a Agência de Defesa Agropecuária do Piauí interditou trezentos e cinquenta e um litros e quatro quilos e meio de agrotóxicos em Teresina após identificar irregularidades no armazenamento e na comercialização em estabelecimentos locais. Em meio às notícias, dados positivos para o meio ambiente piauiense. A Secretaria de Meio Ambiente e Recursos Hídricos apontou que o Piauí registrou quatro mil seiscentos e oitenta e nove focos de queimadas entre setembro e novembro deste ano, o período do B-R-O-Bró. O número representa uma queda de trinta e seis por cento em relação a dois mil e vinte e cinco, sendo o menor registro para o intervalo desde dois mil e treze. Para fechar o nosso giro com cultura e serviço, o Sesc Cajuína recebe nos dias quatro, cinco e seis de dezembro a oitava edição do Mercado Xique Xique. O evento reúne mais de sessenta marcas piauienses e se une à campanha solidária Natal Prateado, ajudando instituições que acolhem idosos no estado. O Teresina Daily Pulse vai ficando por aqui. Continue acompanhando a nossa programação local. Tenha uma excelente quarta-feira.",
+  "segments": [
+    {
+      "category": "Política",
+      "location": "Piauí",
+      "headline": "Profissionais das 585 escolas estaduais do Piauí terão 14º salário",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Teresina",
+      "headline": "FMS autoriza cirurgias bariátricas pelo SUS em parceria com o Hospital Santa Maria",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Infraestrutura",
+      "location": "Teresina",
+      "headline": "Prefeitura prevê R$ 342 milhões para ações nas zonas urbana e rural de Teresina em 2027",
+      "sources": [
+        "G1 Piauí",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Piauí",
+      "headline": "Piauí supera média nacional de gravidez em meninas menores de 14 anos",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Alto Longá",
+      "headline": "Réu por matar empresário em Alto Longá vai a júri popular após quase dez anos",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Zona Sul",
+      "headline": "Pai de menina que denunciou tortura e estupro em Teresina recebe liberdade provisória",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Piauí",
+      "headline": "Piauí registra queda de 36% nos focos de queimadas durante o período do B-R-O-Bró",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Teresina",
+      "headline": "Adapi interdita mais de 350 litros de agrotóxicos irregulares em estabelecimentos de Teresina",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Feira Mercado Xique Xique no Sesc Cajuína alia artesanato à campanha Natal Prateado",
+      "sources": [
+        "Cidade Verde"
+      ]
+    }
+  ]
+}
