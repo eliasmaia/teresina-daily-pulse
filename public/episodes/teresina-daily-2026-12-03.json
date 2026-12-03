@@ -1,0 +1,111 @@
+{
+  "guid": "teresina-daily-2026-12-03",
+  "published_at": "2026-12-03T07:00:39.335507-03:00",
+  "episode_title": "Teresina Daily Pulse: Acordo na APPM, chuva forte, reforma administrativa e serviços gratuitos nesta quinta-feira",
+  "mp3_filename": "teresina-daily-2026-12-03.mp3",
+  "file_size_bytes": 1321200,
+  "audio_script": "Olá, ouvinte. Seja bem-vindo ao boletim Teresina Daily Pulse desta quinta-feira, 3 de dezembro de 2026. Vamos direto aos fatos que movimentam a capital e o estado. Começamos pela área da saúde. Uma vistoria realizada por uma equipe técnica do Conselho Regional de Medicina do Piauí identificou a superlotação dos vinte e quatro leitos obstétricos da Maternidade Wall Ferraz, conhecida como CIAMCA, localizada na zona Sudeste de Teresina. A fiscalização também apontou falta de médicos ultrassonografistas e neonatologistas em dias alternados. Por meio de nota, a Fundação Municipal de Saúde informou que a unidade está com equipe completa e abastecida, registrando alta na demanda. Ainda na política, os prefeitos Manoel Portela, de Aroazes, e Nestor Elvas, de Bom Jesus, chegaram a um entendimento para dividir o comando da Associação Piauiense de Municípios nos próximos dois anos. Manoel ficará à frente da entidade em 2027 e Nestor assumirá em 2028, após acordo selado com a participação do governador Rafael Fonteles. Na segurança e justiça, dois homens, identificados como pai e filho, foram condenados a doze anos de prisão cada um pelo Tribunal do Júri de Campo Maior pelo assassinato do ex-vice-prefeito de Jatobá do Piauí, Alípio Ribeiro dos Santos, ocorrido em junho de 2009. Já a Polícia Civil do Maranhão prendeu um jovem de dezenove anos em Timon, apontado como suspeito de participar de uma tentativa de homicídio no bairro Santa Rosa, em Teresina, em março deste ano. Passando para os serviços e solidariedade, o Dia D da sétima edição da campanha Prato Cheio acontece nesta sexta-feira no Teresina Shopping. A mobilização da Rede Clube começa às seis da manhã e segue até as oito da noite, com arrecadação de alimentos não perecíveis para famílias vulneráveis. Quem doar terá direito a estacionamento gratuito e programação especial na Entrada 7. No setor econômico, os consumidores de Teresina terão uma redução de sete vírgula dezoito por cento nas tarifas de água e esgoto a partir de primeiro de janeiro de 2027, medida oficializada no Diário Oficial do Município após desoneração de tributos federais. No tempo, a chuva voltou com força a Teresina após dias de calor intenso. A Secretaria do Meio Ambiente e Recursos Hídricos indica previsão de chuvas e temporais isolados com ventos fortes em várias regiões do estado até sexta-feira. Na administração pública, a Assembleia Legislativa do Piauí aprovou o projeto de reforma administrativa do Governo do Estado, que cria duas novas secretarias e extingue mil e duzentas funções de confiança, elevando para trinta e dois o número de pastas no Executivo. Atenção também aos beneficiários do Bolsa Família em Teresina: o prazo para o acompanhamento de saúde obrigatório do segundo semestre de 2026 termina em trinta e um de dezembro nas Unidades Básicas de Saúde. No esporte, o Estádio Municipal Lindolfo Monteiro, no Centro de Teresina, está fechado desde o primeiro de dezembro para manutenção do gramado, com reabertura prevista para o dia sete de janeiro, a tempo do Campeonato Piauiense. Na cultura e economia criativa, o Sesc Cajuína recebe o Mercado Xique Xique e a ação Natal Prateado entre os dias quatro e seis de dezembro, com entrada gratuita e venda de ecobags para ajudar instituições de idosos. Para fechar, a Polícia Rodoviária Federal informou que centenas de cargas com pás eólicas continuam cruzando rodovias piauienses, com previsão de tráfego intenso pelo município de Altos nos próximos meses. Este foi o resumo das principais notícias de Teresina e do Piauí. Continue acompanhando nossa programação.",
+  "segments": [
+    {
+      "category": "Saúde",
+      "location": "Maternidade Wall Ferraz (CIAMCA), zona Sudeste de Teresina",
+      "headline": "CRM aponta falhas e superlotação na Maternidade do Dirceu",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Teresina e municípios piauienses",
+      "headline": "Prefeitos fecham acordo para dividir presidência da APPM em 2027 e 2028",
+      "sources": [
+        "G1 Piauí",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Jatobá do Piauí e Campo Maior",
+      "headline": "Pai e filho são condenados por assassinato de ex-vice-prefeito",
+      "sources": [
+        "G1 Piauí",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina Shopping, Teresina",
+      "headline": "Dia D da campanha Prato Cheio oferece estacionamento e serviços gratuitos nesta sexta",
+      "sources": [
+        "G1 Piauí",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Teresina",
+      "headline": "Tarifas de água e esgoto ficarão 7,18% mais baratas em Teresina a partir de janeiro",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Chuva forte atinge Teresina e Semarh prevê temporais no Piauí até sexta-feira",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Assembleia Legislativa do Piauí (Alepi), Teresina",
+      "headline": "Alepi aprova reforma administrativa do governo que cria secretarias e extingue cargos",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Unidades Básicas de Saúde, Teresina",
+      "headline": "Bolsa Família: milhares de pessoas ainda não fizeram atendimento de saúde obrigatório",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Esporte",
+      "location": "Estádio Municipal Lindolfo Monteiro, Centro de Teresina",
+      "headline": "Estádio Lindolfo Monteiro fecha até janeiro para manutenção do gramado",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Sesc Cajuína, Teresina",
+      "headline": "Mercado Xique Xique e campanha Natal Prateado reúnem marcas e ações solidárias",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Bairro Santa Rosa, Teresina, e Timon (MA)",
+      "headline": "Suspeito de tentativa de homicídio em Teresina é preso pela Polícia Civil em Timon",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Infraestrutura",
+      "location": "Altos, Marcolândia e Campo Maior",
+      "headline": "PRF registra transporte de pás eólicas por rodovias e prevê centenas de cargas em Altos",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
