@@ -14,7 +14,7 @@
 ---
 
 * [English](#english)
-* [Português](#português)
+* [Português](#portugues)
 
 ---
 
@@ -82,7 +82,7 @@ The engine automatically generates metadata JSON files and compiles a standard `
 
 ---
 
-
+<a name="portugues"></a>
 ## 🇧🇷 Português
 
 O **Teresina Daily Pulse** é uma engine automatizada de podcast diário que realiza scraping, deduplicação e sumarização de notícias de Teresina, Piauí, convertendo-as em um boletim de áudio profissional utilizando técnicas avançadas de IA.
