@@ -1,0 +1,107 @@
+{
+  "guid": "teresina-daily-2026-12-04",
+  "published_at": "2026-12-04T07:00:46.483482-03:00",
+  "episode_title": "Teresina Daily Pulse – Sexta, 4 de dezembro de 2026",
+  "mp3_filename": "teresina-daily-2026-12-04.mp3",
+  "file_size_bytes": 1552032,
+  "audio_script": "Bom dia, Teresina! Hoje é sexta‑feira, 4 de dezembro de 2026, e você está sintonizado no Teresina Daily Pulse. Vamos às principais notícias do estado e do país.\n\nComeçando pela política nacional, o Supremo Tribunal Federal decidiu, nesta quarta‑feira, arquivar o inquérito que investigava o ex‑presidente Jair Bolsonaro por declarações falsas sobre a covid‑19. A decisão foi assinada pelo presidente da Corte, ministro Edson Fachin, e encerra a apuração das falas feitas em outubro de 2021.\n\nNo âmbito econômico, o Piauí recebeu um impulso de mais de R$ 1,7 bilhão para projetos de armazenamento de energia em baterias. Nove empreendimentos, somando mais de 300 megawatts, foram vencedores do primeiro leilão nacional de baterias, com participação da Neoenergia e da Celeo‑Elecnor. O governador Rafael Fonteles destacou que o investimento vai gerar empregos e fortalecer a cadeia de energias renováveis no estado.\n\nFalando de infraestrutura, o Departamento Estadual de Trânsito do Piauí anunciou um leilão online de veículos e sucatas que acontecerá no dia 30 de dezembro. Os lances iniciais variam de R$ 100 a R$ 15 mil, dependendo da categoria. O certame será realizado pela plataforma VIP Leilões e inclui tanto veículos conservados quanto lotes de sucata para reaproveitamento comercial.\n\nNa justiça de Teresina, desembargadores reduziram a pena de Anderson Figueredo, condenado por tentativa de homicídio contra a ex‑companheira. A nova dosimetria fixa a pena em 2 anos, 1 mês e 21 dias, em regime semiaberto, reconhecendo os crimes de lesão corporal em contexto de violência doméstica e descumprimento de medida protetiva.\n\nEm saúde, o Centro de Hematologia e Hemoterapia do Piauí enviou, pela terceira vez este ano, uma bolsa de sangue raro com fenótipo RzRz para um paciente do Pará. A operação foi feita em parceria com a Fundação Hemopa e viabilizada pelo Cadastro Nacional de Sangue Raro do Ministério da Saúde.\n\nO Instituto Nacional de Meteorologia alertou para tempestades que podem atingir quase todo o Piauí entre quinta‑feira e sábado, com chuvas, trovoadas e risco de alagamentos. O estado está sob aviso amarelo de perigo potencial, e o fenômeno está ligado à presença de um vórtice ciclônico de altos níveis sobre o Nordeste.\n\nEm notícias de política externa, a organização da Cúpula do Mercosul divulgou, por engano, uma foto do ministro das Relações Exteriores, Mauro Vieira, com um bigode que ele não tem. A imagem, provavelmente manipulada por inteligência artificial, foi rapidamente substituída por outra sem a edição.\n\nNo esporte, a Secretaria Municipal de Saúde de Atibaia, interior de São Paulo, investiga 22 atletas que apresentaram sintomas de leptospirose após participarem de uma corrida de obstáculos em novembro. Alguns foram internados e um precisou de cuidados intensivos.\n\nVoltando ao Piauí, a Polícia Civil cumpriu mandado de busca e apreensão em uma clínica de estética em Parnaíba que não possuía alvará de funcionamento. A ação ocorreu após a morte de Renata Alves dos Santos, de 39 anos, que faleceu logo depois de um procedimento de harmonização glútea.\n\nNa região sul, a cidade de Floriano sofreu fortes chuvas nesta quinta‑feira, que derrubaram árvores, desabaram muros e danificaram partes de estabelecimentos comerciais. O Corpo de Bombeiros atendeu diversas ocorrências, mas até o momento não há registro de feridos.\n\nUm toque de cultura local: um baobá plantado na rodovia PI‑301, entre Cocal da Estação e Bom Princípio, foi decorado com luzes natalinas, atraindo motoristas e moradores que apreciam a árvore exótica iluminada.\n\nPor fim, a Fundação Municipal de Saúde de Teresina está investigando um possível caso de mpox em uma criança internada no Hospital Municipal da Criança. O paciente está em isolamento e a confirmação depende dos resultados laboratoriais. Até agora, a capital registra quatro casos confirmados e onze em investigação.\n\nEssas foram as principais notícias de hoje. Eu sou [seu nome] e você está ouvindo o Teresina Daily Pulse. Até amanhã, com mais informações que importam para a nossa gente.",
+  "segments": [
+    {
+      "category": "Política",
+      "location": "Brasil",
+      "headline": "STF arquiva inquérito contra Jair Bolsonaro por desinformação sobre a covid",
+      "sources": [
+        "Cidade Verde",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Piauí",
+      "headline": "Piauí recebe mais de R$ 1,7 bilhão em investimentos de baterias",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Infraestrutura",
+      "location": "Piauí",
+      "headline": "Detran-PI anuncia leilão online de veículos e sucatas com lances a partir de R$ 100",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina",
+      "headline": "Desembargadores reduzem pena de Anderson Figueredo para 2 anos e 1 mês",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Piauí",
+      "headline": "Hemopi envia terceira bolsa de sangue raro ao Pará",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Piauí",
+      "headline": "INMET alerta para tempestades no estado entre quinta e sábado",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Montevidéu",
+      "headline": "Foto editada com bigode de Mauro Vieira é retirada da divulgação da Cúpula do Mercosul",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Atibaia, São Paulo",
+      "headline": "22 atletas suspeitos de leptospirose após corrida de obstáculos",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Parnaíba",
+      "headline": "Clínica de estética sem alvará é alvo de operação da Polícia Civil após morte de cliente",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Floriano",
+      "headline": "Chuva forte causa queda de árvores e danos a estabelecimentos",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "PI-301 entre Cocal e Bom Princípio",
+      "headline": "Baobá da PI-301 recebe decoração natalina",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Teresina",
+      "headline": "FMS investiga suspeita de mpox em criança no Hospital Municipal da Criança",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
