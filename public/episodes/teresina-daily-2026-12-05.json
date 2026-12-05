@@ -1,0 +1,107 @@
+{
+  "guid": "teresina-daily-2026-12-05",
+  "published_at": "2026-12-05T07:00:41.307686-03:00",
+  "episode_title": "Teresina Daily Pulse - Sábado, 5 de Dezembro de 2026",
+  "mp3_filename": "teresina-daily-2026-12-05.mp3",
+  "file_size_bytes": 1234944,
+  "audio_script": "Olá, bom dia! Você está ouvindo o Teresina Daily Pulse, o seu boletim informativo local deste sábado, 5 de dezembro de 2026. Vamos aos principais destaques da capital e do estado. Começamos com uma decisão do Tribunal de Justiça do Piauí. A Primeira Câmara Especializada Criminal determinou a retirada de mais um vídeo dos autos do processo contra João Henrique Bonfim, réu por homicídio qualificado após o acidente que vitimou Laurielle da Silva Oliveira e Francisco Felipe Oliveira Duarte, em dezembro de 2024, na zona Leste de Teresina. O colegiado entendeu que a gravação faz parte do conjunto de imagens de câmeras de segurança desconsideradas por falta de cadeia de custódia. Na segurança pública, a Polícia Civil do Piauí indiciou o homem suspeito de dopar e estuprar quatro mulheres em Teresina. Ele responde por estupros, ameaça, lesão corporal e violência psicológica, após investigações conduzidas a partir de denúncia na plataforma Bo Fácil e prisão preventiva cumprida em novembro. Ainda na capital, um motorista foi preso na zona Leste após bater em uma motocicleta e capotar o carro. De acordo com a Polícia Militar, o homem dirigia sob efeito de álcool no bairro Pedra Mole e portava uma pistola com munições. Na Delegacia de Proteção à Criança e ao Adolescente, o delegado Hugo Alcântara acompanha o caso de uma menina de oito anos que denunciou abusos sexuais e maus-tratos praticados pelo pai. O investigado foi autuado e está em liberdade provisória. Fora da capital, na cidade de Timon, um homem ainda não identificado foi morto com um tiro no peito no bairro Cidade Nova. A vítima, que tinha passagens pelo sistema prisional por violência doméstica, chegou a ser levada ao Hospital do Parque Alvorada por familiares, mas não resistiu. Já na zona rural de Pio IX, no Sul do Piauí, um idoso de setenta e três anos foi conduzido à Delegacia de Polícia Civil após admitir ter matado uma cadela a pauladas na localidade Massal. A Polícia Militar apreendeu uma espingarda e materiais de munição no local. Na política estadual, o governador Rafael Fonteles confirmou a permanência dos atuais gestores de quatro órgãos para o próximo mandato: Thaís Araripe Dias na Agrespi, Flávio Chaib na PiauíPrev, Rodrigo Cavalcante no Interpi e Marcelo Bueno na Badespi. Em agenda na Universidade Federal do Piauí, a ministra da Ciência, Tecnologia e Inovação, Luciana Santos, defendeu a continuidade dos investimentos federais na área em 2027 e afirmou que o compromisso do presidente Lula com o setor é firme. Na Fundação Municipal de Saúde de Teresina, a presidente Leopoldina Cipriano negou qualquer boicote a emendas parlamentares de vereadores e esclareceu que a execução depende do cumprimento de normas técnicas do Sistema Único de Saúde. No interior, o Ministério Público expediu recomendação à prefeitura de Padre Marcos para coibir a condução de motocicletas por crianças e adolescentes na região. E atenção para a próxima semana: na terça-feira, dia 8 de dezembro, Teresina celebra o feriado de Nossa Senhora da Conceição, com alterações no funcionamento de bancos, comércio e supermercados. Por fim, o artesanato piauiense ganha destaque com Dona Zélia, de oitenta e cinco anos, e Jani Meire, que preparam peças natalinas repletas de memória e afeto. Continue acompanhando a nossa programação. Tenha um excelente sábado.",
+  "segments": [
+    {
+      "category": "Segurança",
+      "location": "Pio IX",
+      "headline": "Idoso é conduzido após matar cadela a pauladas na zona rural",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Teresina",
+      "headline": "Ministra defende orçamento da ciência em 2027 durante agenda na UFPI",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "TJPI exclui mais um vídeo de ação contra réu por morte de casal",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina",
+      "headline": "Suspeito de dopar e estuprar quatro mulheres em Teresina é indiciado pela Polícia Civil",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Artesãs piauienses transformam memórias e fé em peças para o Natal",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Timon",
+      "headline": "Homem é morto com tiro no peito no bairro Cidade Nova",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Teresina",
+      "headline": "Presidente da FMS nega boicote a emendas de vereadores",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Padre Marcos",
+      "headline": "Promotor cobra autoridades sobre crianças e adolescentes pilotando motos",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Feriado de Nossa Senhora da Conceição altera funcionamento de serviços",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Teresina",
+      "headline": "Governador Rafael Fonteles confirma permanência de gestores de quatro órgãos estaduais",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina",
+      "headline": "DPCA investiga denúncia de abusos sexuais e maus-tratos contra criança de 8 anos",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina",
+      "headline": "Motorista bêbado bate em moto, capota carro e é preso com arma no bairro Pedra Mole",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
