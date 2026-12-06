@@ -1,0 +1,106 @@
+{
+  "guid": "teresina-daily-2026-12-06",
+  "published_at": "2026-12-06T07:00:38.041984-03:00",
+  "episode_title": "Teresina Daily Pulse: Provas da Polícia Militar, Feriado de Nossa Senhora da Conceição e Economia em Destaque",
+  "mp3_filename": "teresina-daily-2026-12-06.mp3",
+  "file_size_bytes": 1262304,
+  "audio_script": "Olá ouvinte. Seja bem-vindo ao boletim Teresina Daily Pulse deste domingo, seis de dezembro de 2026. Vamos direto aos fatos que movimentam a capital e o estado. Comecemos com a área da saúde em Teresina. A Fundação Municipal de Saúde confirmou que foi descartada a suspeita de Mpox em uma criança que estava internada no Hospital da Criança. O resultado negativo saiu após exames laboratoriais. A criança segue internada recebendo acompanhamento multiprofissional, apresenta boa evolução clínica e tem previsão de alta médica para este sábado. Na política estadual, o secretário de Administração, Samuel Pontes do Nascimento, informou que o pagamento do décimo terceiro salário dos servidores públicos será depositado até o dia vinte de dezembro. O gestor destacou que a tabela de pagamentos para o ano de 2027 ficará sob a responsabilidade da nova equipe econômica. No setor industrial, a Federação das Indústrias do Estado do Piauí encerra o ano com alertas sobre os impactos da reforma tributária em 2027. Segundo a entidade, as incertezas na regulamentação do novo sistema trazem insegurança para o planejamento das empresas piauienses. Em outra frente de serviço essencial, o Centro de Hematologia e Hemoterapia do Piauí lembra que a rede conta com quatro unidades em Teresina, Picos, Parnaíba e Floriano, além de vinte agências transfusionais em hospitais, para garantir o estoque de sangue e hemocomponentes. Aproveitando o clima de fim de ano, artesãs piauienses destacam a produção de peças natalinas artesanais, unindo memórias de família e tradições passadas de geração em geração. E para quem tenta fechar as contas do mês, a conta de energia veio mais cara no Piauí após o reajuste tarifário médio de seis vírgula setenta por cento aprovado pela Agência Nacional de Energia Elétrica, o que exige atenção redobrada no orçamento doméstico durante o período de maior uso de aparelhos de refrigeração devido ao calor na capital. Na segurança pública, a Polícia Civil efetuou a prisão no município de Miguel Alves de um homem investigado por envolvimento em um duplo homicídio na cidade de União, com investigações apontando para disputas entre organizações criminosas. Já a Secretaria da Justiça instituiu uma equipe especial para coordenar a implantação do Sistema de Procedimentos Policiais Eletrônicos na Polícia Penal do Piauí, otimizando o registro de ocorrências no sistema prisional. No âmbito federal em Teresina, a Polícia Federal prendeu em flagrante duas pessoas de nacionalidade libanesa que tentavam obter passaportes brasileiros utilizando documentação fraudulenta na Superintendência Regional. Ainda na capital, equipamentos de musculação apreendidos durante a segunda fase da Operação Arnóbio, em uma academia no Maranhão vinculada a investigações de lavagem de dinheiro, foram transferidos para a Academia de Polícia Civil do Piauí por determinação judicial. Voltando ao serviço na cidade, fique atento porque a próxima terça-feira, oito de dezembro, é feriado de Nossa Senhora Imaculada Conceição em Teresina. Bancos estarão fechados, enquanto o comércio e os shoppings funcionarão com horários especiais. E para os milhares de inscritos, atenção aos horários do concurso público da Polícia Militar do Piauí que acontece neste domingo em Teresina. Os portões dos locais de prova fecham impreterivelmente às oito horas e trinta minutos da manhã, conforme as regras da Fundação Carlos Chagas. Este foi o boletim Teresina Daily Pulse de hoje. Continue acompanhando nossa programação local.",
+  "segments": [
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "FMS descarta suspeita de Mpox em criança internada no Hospital da Criança",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Piauí",
+      "headline": "Secretário anuncia pagamento do décimo terceiro até o dia vinte de dezembro",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Piauí",
+      "headline": "Fiepi aponta preocupações com os impactos da reforma tributária em 2027",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina, Picos, Parnaíba e Floriano",
+      "headline": "Hemopi reforça importância da doação de sangue no estado",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Piauí",
+      "headline": "Artesãs piauienses preparam peças natalinas com foco na tradição e na fé",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Piauí",
+      "headline": "Consumidores buscam alternativas após reajuste tarifário médio de seis vírgula setenta por cento na conta de energia",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Miguel Alves e União",
+      "headline": "Polícia Civil prende suspeito de envolvimento em duplo homicídio",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Piauí",
+      "headline": "Secretaria da Justiça institui equipe para implantação do sistema eletrônico de ocorrências na Polícia Penal",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Feriado de Nossa Senhora da Conceição na terça-feira altera funcionamento de serviços",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Candidatos realizam provas do concurso público da Polícia Militar neste domingo",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina e Bacabal",
+      "headline": "Aparelhos de musculação apreendidos em operação passam a integrar a Academia de Polícia Civil",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina",
+      "headline": "Polícia Federal prende cidadãos libaneses por uso de documentação fraudulenta",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
