@@ -1,0 +1,99 @@
+{
+  "guid": "teresina-daily-2026-12-07",
+  "published_at": "2026-12-07T07:00:44.610714-03:00",
+  "episode_title": "Teresina Daily Pulse: Segunda-feira, 7 de dezembro de 2026",
+  "mp3_filename": "teresina-daily-2026-12-07.mp3",
+  "file_size_bytes": 1313136,
+  "audio_script": "Ola, comecamos agora o boletim Teresina Daily Pulse nesta segunda-feira, sete de dezembro de 2026. Trazemos os principais fatos que movimentam Teresina e o estado do Piaui nesta manha. Começamos com uma noticia triste. A vereadora Geane da Silva, conhecida como Preta Curral, de quarenta e quatro anos, e a sobrinha dela, Lauriane Borges, de quinze anos, morreram em um acidente de carro na noite do ultimo sabado na rodovia estadual PI-219, no municipio de Canavieira. O veiculo em que elas estavam saiu da pista e capotou em uma ribanceira. Outras duas pessoas ficaram feridas e foram socorridas por equipes do Servico de Atendimento Movel de Urgencia. Ainda na regiao sul do estado, em Oeiras, um idoso de setenta anos, identificado como Benedito Pereira da Silva, morreu na manha de domingo apos perder o controle da motocicleta que conduzia e bater contra uma mureta na Avenida Dom Expedito Lopes. Em Teresina, a policia militar realizou a Operacao Hexagono no bairro Buenos Aires, na zona norte da capital. Oito pessoas foram conduzidas para a central de flagrantes e uma pistola calibre nove milimetros foi apreendida pela equipe do Batalhao de Rondas Ostensivas de Natureza Especial. E o Tribunal de Justica do Piaui marcou para o dia dezessete de fevereiro de dois mil e vinte e sete o julgamento de Francisco Cristovao Ferreira da Costa. Ele e acusado de ser o mandante do assassinato de Daniel Rodrigues da Silva, ocorrido em fevereiro de dois mil e catorze dentro de uma borracharia no bairro Mocambinho, tambem na zona norte de Teresina. Na area economica e de gestao publica, o superintendente da Caixa Economica Federal no Piaui, Francisco Elizomar, afirmou que a instituicao trabalha com a expectativa de ampliar as contratacoes do programa Minha Casa, Minha Vida a partir de dois mil e vinte e sete, buscando superar a marca de quatorze mil unidades habitacionais contratadas no estado durante o atual mandato federal. Ainda sobre servico publico, o Governo do Piaui instituiu um censo previdenciario obrigatorio para servidores estaduais ativos, aposentados, militares e pensionistas. A medida, publicada no Diario Oficial do Estado, exige atualizacao cadastral sob pena de bloqueio de pagamentos. Em relacao a atuacao de orgaos de controle, a Procuradoria-Geral de Justica do Piaui oficializou o afastaento por cinco anos, com reducao de salario, do promotor de Justica Mauricio Verdejo, titular da sexta promotoria de Justica de Picos. A punicao atende a uma decisao do Conselho Nacional do Ministerio Publico. Na infraestrutura da capital, fique atento. A Companhia Ferroviaria e de Logistica do Piaui informou que o metro de Teresina tera circulacao limitada e viagens suspensas a partir de hoje e ate o proximo dia onze de dezembro. Os ajustes ocorrem devido a servicos de remodelacao e interligacao da via ferrea no trecho entre a Estacao Parque Ideal e a Rua Doutor Pedro Teixeira, com os veiculos leves sobre trilhos do ramal Itarare operando apenas ate a Estacao Renascenca. Alem disso, lembre-se que amanha e feriado municipal de Nossa Senhora da Conceicao em Teresina. Bancos estarao fechados, enquanto comercio, supermercados e shopping centers vao funcionar em horarios diferenciados. Para fechar, se voce fez uma fezinha na Mega-Sena, saiba que vinte e seis apostas feitas em treze cidades do Piaui acertaram a quadra no concurso sorteado neste domingo. Os premios variam de oitocentos e dezesseis a dois mil quatrocentos e cinquenta reais, incluindo um bolao premiado registrado em Teresina. O Teresina Daily Pulse encerra aqui. Tenham todos uma excelente segunda-feira e ate o proximo boletim.",
+  "segments": [
+    {
+      "category": "Segurança",
+      "location": "Canavieira",
+      "headline": "Vereadora Geane da Silva e sobrinha morrem em acidente de carro na PI-219",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Teresina",
+      "headline": "Caixa prevê ampliar contratações do Minha Casa, Minha Vida no Piauí a partir de 2027",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Teresina",
+      "headline": "Governo do Piauí institui censo previdenciário obrigatório para servidores e pensionistas",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Bairro Buenos Aires",
+      "headline": "Oito pessoas são presas e arma é apreendida em operação da PM na zona Norte de Teresina",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Bairro Mocambinho",
+      "headline": "Tribunal de Justiça marca julgamento de acusado de mandar matar namorado da ex em 2014",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Artesãs piauienses destacam memórias e tradição na produção de peças natalinas",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Picos",
+      "headline": "Promotor de Justiça Maurício Verdejo é afastado das funções por cinco anos",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Feriado de Nossa Senhora da Conceição altera funcionamento de serviços nesta terça-feira",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Oeiras",
+      "headline": "Idoso de 70 anos morre após perder controle de moto e colidir contra mureta",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Infraestrutura",
+      "location": "Teresina",
+      "headline": "Metrô de Teresina tem circulação limitada e viagens suspensas para obras na via férrea",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Teresina",
+      "headline": "Vinte e seis apostas do Piauí acertam a quadra no concurso da Mega-Sena",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
