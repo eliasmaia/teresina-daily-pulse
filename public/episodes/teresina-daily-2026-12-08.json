@@ -1,0 +1,107 @@
+{
+  "guid": "teresina-daily-2026-12-08",
+  "published_at": "2026-12-08T07:00:47.220067-03:00",
+  "episode_title": "Teresina Daily Pulse: Comércio no feriado, saúde, segurança e previsão do tempo",
+  "mp3_filename": "teresina-daily-2026-12-08.mp3",
+  "file_size_bytes": 1244016,
+  "audio_script": "Ola ouvinte, seja muito bem-vindo ao boletim Teresina Daily Pulse nesta terca-feira, 8 de dezembro de 2026. Vamos direto aos fatos que movimentam a capital e o estado do Piaui. Comecando pela prestacao de servico, o feriado municipal de Nossa Senhora da Imaculada Conceicao altera o funcionamento do comercio em Teresina. Segundo o Sindicato dos Lojistas do Piaui, as lojas do Centro podem abrir ate as 18 horas, e os estabelecimentos nos bairros tem autorizacao para funcionar alem desse horario. Nos shoppings, o atendimento segue regular. Vale lembrar que, por se tratar de um feriado municipal, os orgaos publicos municipais, estaduais e federais nao abrem hoje, retomando o atendimento normal amanha. No ambito da saude publica, o painel epidemiologico do Ministerio da Saude aponta o registro de casos de Mpox no Piaui. A Secretaria de Estado da Saude esclarece que o estado contabiliza sete casos confirmados de moradores locais, distribuidos entre Teresina, Altos e Parnaiba, apos a contabilizacao de um paciente residente em Fortaleza ser redirecionada ao estado de origem. Ainda na capital, a Ordem dos Advogados do Brasil, Seccional Piaui, solicitou a Prefeitura de Teresina a instalacao de bebedouros publicos cobertos e gratuitos em pontos estrategicos. A medida visa garantir agua potavel para pedestres, pessoas em situacao de rua e animais, com prazo de trinta dias para que o municipio apresente um plano de acao. No setor cultural, a quarta Mostra Piranhao de Cinema anunciou sua programacao para o periodo de 18 a 22 de dezembro. Com o tema Territorio Inventado, o evento reunira quarenta producoes audiovisuais, concentrando as exibicoes em Teresina no Museu da Imagem e do Som. No esporte e na cultura, o fim de semana tambem registrou noticias diversas. Na area de seguranca publica e ocorrescencias pelo estado, o Tribunal de Contas do Piaui apontou um deficit expressivo de pessoal e forte desigualdade na distribuicao de servidores no âmbito da Policia Civil do Estado, conforme levantamento aprovado pelo plenario do tribunal. Em Regeneracao, a Policia Civil investiga a morte de um jovem de 21 anos, identificado como Samuel Jackson Alves Rodrigues. Segundo o delegado Saul Laurentino, a principal linha de investigacao aponta para uma disputa entre faccoes criminosas. Em outra ocorrencia no mesmo municipio, um homem foi encontrado morto com perfuracoes de arma de fogo na localidade Ladeira do Papagaio. No litoral piauiense, a Policia Militar localizou partes de um cadaver, incluindo um cranio, enterrado proximo a um cajueiro em uma regiao de dificil acesso no bairro Rancho Alegre, em Luis Correia. Nas estradas, um grave acidente na Rodovia Federal 343, entre os municipios de Floriano e Jerumenha, resultou na morte de um motorista que ficou preso as ferragens de seu veiculo apos um capotamento. A esposa e o filho da vitima sofreram ferimentos leves. Sobre a previsao do tempo, a Secretaria de Estado do Meio Ambiente e Recursos Hidricos informou que a semana comeca com previsao de reducao de chuvas e temperaturas que podem atingir os quarenta graus em gran parte do Piaui. O cenario difere do temporal com granizo registrado dias atras em Picos, que causou danos a rede eletrica e estrutural na regiao sul do estado. Continuamos acompanhando todas as atualizacoes do dia. Continue ligado na nossa programacao.",
+  "segments": [
+    {
+      "category": "Cidade",
+      "location": "Centro e bairros de Teresina",
+      "headline": "Funcionamento do comércio e órgãos públicos no feriado de 8 de dezembro",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Zona Leste de Teresina",
+      "headline": "Criança morre após afogamento em clube durante evento restrito",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Teresina, Altos e Parnaíba",
+      "headline": "Secretaria de Estado da Saúde confirma novos dados sobre casos de Mpox",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Bairro de Fátima, zona Leste",
+      "headline": "Suplente de vereador e familiares são atacados por enxame de abelhas",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "OAB-PI solicita instalação de bebedouros públicos para pessoas e animais",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Museu da Imagem e do Som (MIS)",
+      "headline": "Mostra Piranhão de Cinema divulga programação e exibições para dezembro",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Regeneração",
+      "headline": "Homem é encontrado morto com marcas de tiros na zona rural do município",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Piauí",
+      "headline": "Tribunal de Contas aponta déficit de profissionais na Polícia Civil do Estado",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Luís Correia",
+      "headline": "Polícia Militar localiza crânio e restos mortais em região de difícil acesso",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "BR-343, entre Floriano e Jerumenha",
+      "headline": "Acidente em rodovia resulta na morte de motorista e ferimentos em familiares",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Picos",
+      "headline": "Secretaria do Meio Ambiente aponta redução de chuvas e altas temperaturas",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Regeneração",
+      "headline": "Polícia Civil investiga morte de jovem e aponta suspeita de briga entre facções",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
