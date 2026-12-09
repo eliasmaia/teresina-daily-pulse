@@ -1,0 +1,107 @@
+{
+  "guid": "teresina-daily-2026-12-09",
+  "published_at": "2026-12-09T07:00:55.404092-03:00",
+  "episode_title": "Teresina Daily Pulse: Quarta-feira, 9 de dezembro de 2026",
+  "mp3_filename": "teresina-daily-2026-12-09.mp3",
+  "file_size_bytes": 1451520,
+  "audio_script": "Olá, bom dia. Quarta-feira, 9 de dezembro de 2026. Você está ouvindo o Teresina Daily Pulse, com as principais notícias do dia para Teresina e para todo o estado do Piauí. Começamos com a área de segurança. Imagens de câmeras de segurança registraram a ação de criminosos durante o assalto a dois postos de combustíveis em Monsenhor Gil. Os crimes aconteceram na madrugada de ontem, terça-feira, em estabelecimentos localizados às margens da rodovia BR-316. Ao todo, foram levados dois mil e trezentos reais. Um dos postos fica no povoado Baixa Grande, e o segundo, cerca de trinta minutos depois, na região central do município. Ainda sobre segurança, na zona Sudeste de Teresina, duas pessoas ficaram feridas após uma colisão entre duas motocicletas no fim da tarde de ontem, no Parque Poti. As vítimas foram socorridas pelo Serviço de Atendimento Móvel de Urgência e encaminhadas a uma unidade hospitalar. O Batalhão de Policiamento de Trânsito e a Polícia Militar atenderam a ocorrência. Em Pio IX, município a cerca de quatrocentos e vinte e cinco quilômetros de Teresina, um homem de cinquenta e four anos foi preso por descumprir medida protetiva que o proibia de se aproximar de uma mulher. Segundo a Polícia Militar, ele já havia sido detido no início do mês por perseguição, injúria e ameaça contra a mesma vítima. Em Teresina, a Polícia Civil informou que um homem de quarenta e dois anos, preso suspeito de homicídio, confessou um segundo assassinato e afirmou em interrogatório que se considerava um justiceiro. Na rodovia BR-230, entre os municípios de Floriano e Nazaré do Piauí, um motorista ficou ferido após uma colisão entre dois veículos de carga na tarde de ontem. A ocorrência foi atendida pela Polícia Rodoviária Federal e pelo Serviço de Atendimento Móvel de Urgência. Na política e administração local, o presidente da Câmara Municipal de Teresina, vereador Enzo Samuel, defendeu que a Prefeitura rompa o contrato com o Sindicato das Empresas de Transportes Urbanos de Passageiros de Teresina caso o serviço de qualidade não seja entregue à população. A declaração foi dada durante entrevista ao Jornal do Piauí, da TV Cidade Verde. Ainda no âmbito institucional, o Tribunal Regional do Trabalho do Piauí encerra o biênio com a conquista do Selo Diamante do Conselho Nacional de Justiça, a principal categoria do prêmio de qualidade, e terá uma gestão exclusivamente feminina a partir de janeiro de 2027. Nas finanças e infraestrutura do estado, as operações com minério de ferro no Porto Piauí, no litoral piauiense, foram embargadas pelo Instituto Chico Mendes de Conservação da Biodiversidade após a identificação de indícios de contaminação ambiental em uma área de manguezal na Área de Proteção Ambiental Delta do Parnaíba. A medida suspende as atividades da cadeia do minério de ferro dias após a primeira exportação pelo terminal. Em educação e ciência, uma pesquisa desenvolvida na Universidade Federal do Piauí transformou resíduos da indústria da castanha de caju em material capaz de remover contaminantes da água, alcançando alta eficácia em testes de laboratório. Na Universidade Estadual do Piauí, começam hoje as inscrições para o Programa Auxílio-Moradia, que oferece oitenta bolsas para estudantes de baixa renda em seus doze campi. O prazo segue aberto até o dia vinte e um de dezembro por meio do sistema acadêmico da instituição. Para quem aguarda a reaplicação do Exame Nacional do Ensino Médio, o Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira liberou os locais de prova na Página do Participante, com as avaliações marcadas para os dias quinze e dezesseis de dezembro. Para encerrar com uma boa ação, o projeto Natal Prateado do grupo Cidade Verde destaca o Mural dos Sonhos, reunindo cartinhas de pessoas com sessenta anos ou mais no Piauí com pedidos que vão desde cestas natalinas até o desejo de paz mundial. O boletim Teresina Daily Pulse de hoje encerra aqui. Continue acompanhando a nossa programação local.",
+  "segments": [
+    {
+      "category": "Segurança",
+      "location": "Monsenhor Gil",
+      "headline": "Grupo armado assalta dois postos de combustível na BR-316",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Teresina",
+      "headline": "Presidente da Câmara apoia Sílvio Mendes e defende rompimento com o Setut",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Parque Poti, Teresina",
+      "headline": "Colisão entre motocicletas deixa dois feridos na zona Sudeste",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Pesquisa da UFPI usa casca de castanha de caju para limpar água",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Mural dos Sonhos do Natal Prateado recebe pedidos de idosos no Piauí",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Pio IX",
+      "headline": "Homem é preso pela segunda vez por descumprir medida protetiva",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Teresina",
+      "headline": "Tribunal Regional do Trabalho do Piauí conquista Selo Diamante do CNJ",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Inep libera locais de prova da reaplicação do Enem 2026",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Universidade Estadual do Piauí abre inscrições para auxílio-moradia",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Floriano e Nazaré do Piauí",
+      "headline": "Motorista fica ferido após colisão entre veículos de carga na BR-230",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina",
+      "headline": "Homem preso por homicídio confessa segundo assassinato à Polícia Civil",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Litoral do Piauí",
+      "headline": "Operações com minério de ferro no Porto Piauí são embargadas pelo ICMBio",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
