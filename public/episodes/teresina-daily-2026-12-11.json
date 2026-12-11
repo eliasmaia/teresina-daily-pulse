@@ -1,0 +1,111 @@
+{
+  "guid": "teresina-daily-2026-12-11",
+  "published_at": "2026-12-11T07:00:42.359285-03:00",
+  "episode_title": "Teresina Daily Pulse – Sexta, 11 de dezembro de 2026",
+  "mp3_filename": "teresina-daily-2026-12-11.mp3",
+  "file_size_bytes": 1505664,
+  "audio_script": "Bom dia, Teresina! Hoje é sexta-feira, 11 de dezembro de 2026, e são 07h01. Vamos ao Teresina Daily Pulse com as principais notícias do estado.\n\nDois piauienses perderam a vida na tarde de quarta-feira, 9 de dezembro, quando uma torre de transmissão de energia desabou em Engenheiro Navarro, Minas Gerais. José da Costa Rodrigues, de Esperantina, e Elimar Lima Carvalho, de Morro do Chapéu, estavam entre as seis vítimas fatais. O delegado Bruno Rezende da Silveira informou que os corpos foram encaminhados ao IML e seguirão para seus estados de origem.\n\nNa capital, o pastor Elvys Cabral foi sequestrado na quinta-feira, 10, em frente à Convenção Estadual das Assembleias de Deus do Piauí, no Parque São João, zona Sul. Dois suspeitos foram presos depois que a Guarda Civil Municipal localizou o veículo na zona Sudeste, no bairro Santana, e o acompanhou até o bairro Santa Isabel, onde a vítima foi encontrada em segurança.\n\nEm notícias de política, o senador Ciro Nogueira, do PP, foi nomeado para a Secretaria de Articulação Institucional da Prefeitura de Teresina. O decreto foi assinado pelo prefeito Silvio Mendes e pelo vice‑prefeito Jeová Alencar. O senador está em Brasília e ainda não definiu a data para assumir o cargo.\n\nUm avião caiu nas proximidades da Rodovia Transcerrados, na região de Uruçuí, Sul do Piauí, por volta das 20h20 da quinta-feira. A aeronave foi encontrada a cerca de 100 metros do ponto indicado, com as portas abertas e sem ocupantes. Polícia Militar, Bombeiros e Samu participaram das buscas.\n\nNa zona Leste, o Corpo de Bombeiros Militar do Piauí continua monitorando o rescaldo de um incêndio que atingiu empresas na Avenida João XXIII na manhã de quinta. Apesar do controle das chamas, ainda há pontos de reignição, mas a situação está sob controle.\n\nEm União, a Polícia Civil cumpriu mandado e prendeu quatro suspeitos de homicídio e tráfico de drogas. O crime, ocorrido em setembro de 2023, tinha como vítima Valdinar Pereira dos Santos, conhecido como \"Delegado\". Um quinto suspeito foi preso em flagrante no mesmo dia.\n\nNa mesma tarde, a Polícia Militar deteve em Elesbão Veloso um homem identificado pelas iniciais F.D.S., suspeito de ameaçar a própria mãe com um facão. O suspeito estava sob efeito de álcool e foi encaminhado à delegacia local.\n\nO Instituto Nacional de Meteorologia manteve alerta de onda de calor para oito municípios do Sul do Piauí – Avelino Lopes, Corrente, Cristalândia do Piauí, Curimatá, Júlio Borges, Parnaguá, Riacho Frio e Sebastião Barros. As temperaturas podem ficar até cinco graus acima da média por pelo menos cinco dias.\n\nO projeto Natal Prateado, do grupo Cidade Verde, segue arrecadando alimentos, leite e fraldas em lojas Jelta Fiat de Teresina, Picos e Parnaíba. As doações serão destinadas a instituições que cuidam de idosos, como o Abrigo São Lucas e a Casa de São José.\n\nO Corpo de Bombeiros do Estado informou que, entre janeiro de 2021 e 9 de dezembro de 2026, foram registrados 514 incêndios em estabelecimentos comerciais no Piauí, sendo 413 em Teresina. Na manhã de quinta, duas lojas na Avenida João XXIII foram consumidas por chamas que se iniciaram em um estabelecimento de refrigeração e se espalharam para uma loja vizinha de produtos para piscinas.\n\nNa área de segurança pública, uma mulher de 56 anos e um adolescente de 15 foram presos nesta quinta-feira por transportar pasta base de cocaína em malas dentro de um ônibus que partiu do Rio de Janeiro com destino a Teresina. A apreensão ocorreu na sede da Denarc, após monitoramento das autoridades.\n\nPor fim, no Senado, os três senadores piauiense – Ciro Nogueira, Jussara Lima e Marcelo Castro – votaram a favor da PEC do Ajuste Fiscal, medida que busca conter o crescimento dos gastos públicos.\n\nEssas foram as principais notícias de hoje. Continue conosco para mais informações ao longo do dia. Boa jornada a todos!",
+  "segments": [
+    {
+      "category": "Segurança",
+      "location": "Engenheiro Navarro, Minas Gerais",
+      "headline": "Dois piauienses morrem em desabamento de torre de energia em Engenheiro Navarro (MG)",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Parque São João, zona Sul de Teresina",
+      "headline": "Pastor Elvys Cabral é sequestrado e preso em Teresina",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Teresina",
+      "headline": "Senador Ciro Nogueira é nomeado secretário de Relações Institucionais da Prefeitura de Teresina",
+      "sources": [
+        "G1 Piauí",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Uruçuí, Sul do Piauí, próximo à Rodovia Transcerrados",
+      "headline": "Aeronave cai nas proximidades da Rodovia Transcerrados, em Uruçuí, sem ocupantes",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Avenida João XXIII, zona Leste de Teresina",
+      "headline": "Bombeiros monitoram rescaldo de incêndio em empresas da Avenida João XXIII, zona Leste",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "União, Piauí",
+      "headline": "Polícia Civil prende quatro suspeitos de homicídio e tráfico no município de União",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Elesbão Veloso, Piauí",
+      "headline": "Polícia Militar detém suspeito de ameaçar mãe com facão em Elesbão Veloso",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Sul do Piauí (Avelino Lopes, Corrente, Cristalândia do Piauí, Curimatá, Júlio Borges, Parnaguá, Riacho Frio e Sebastião Barros)",
+      "headline": "INMET mantém alerta de onda de calor para oito municípios do Sul do Piauí",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina, Picos e Parnaíba",
+      "headline": "Projeto Natal Prateado arrecada alimentos em lojas Jelta Fiat de Teresina, Picos e Parnaíba",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina, Avenida João XXIII",
+      "headline": "CBMEPI registra 514 incêndios em estabelecimentos comerciais no Piauí desde 2021; incêndio destrói duas lojas na Avenida João XXIII",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina, Denarc",
+      "headline": "Mulher e adolescente são presos por transportar pasta base de cocaína em ônibus que chegava do Rio de Janeiro",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Senado Federal",
+      "headline": "Senadores do Piauí votam a favor da PEC do Ajuste Fiscal no Senado",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
