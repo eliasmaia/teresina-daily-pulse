@@ -1,0 +1,108 @@
+{
+  "guid": "teresina-daily-2026-12-12",
+  "published_at": "2026-12-12T07:00:35.861889-03:00",
+  "episode_title": "Teresina Daily Pulse – sábado, 12 de dezembro de 2026",
+  "mp3_filename": "teresina-daily-2026-12-12.mp3",
+  "file_size_bytes": 1268928,
+  "audio_script": "Bom dia, ouvintes do Teresina Daily Pulse. Hoje é sábado, 12 de dezembro de 2026. Começamos com a saúde da nossa capital. O Conselho Regional de Medicina do Piauí constatou que a Maternidade do Satélite, na zona Leste, está operando com redução temporária de leitos, falta de ultrassom à noite e nos fins de semana, além de atrasos na transferência de pacientes. A vistoria foi feita na quinta‑feira, com o conselheiro Ubiratan Martins e o médico fiscal Juarez Holanda presentes. Passando para a educação, a Secretaria Municipal de Educação divulgou o calendário de matrículas 2027 para novos alunos da rede pública. As inscrições serão feitas online e, após a pré‑matricula, os responsáveis deverão confirmar a vaga na escola indicada. Ainda na área de serviço público, a Associação Piauiense de Municípios vai lançar, até 23 de dezembro, editais de concurso unificado com mais de três mil vagas distribuídas entre 30 prefeituras. Essa é uma oportunidade importante para quem busca estabilidade no setor público. Na segurança, duas notícias marcantes. Na manhã de sexta‑feira, Tays Daiane Rocha Machado, proprietária do Bar da Thays, foi baleada na porta de sua casa, no bairro Madre Teresa. Dois suspeitos em motocicleta abriram fogo e a vítima foi socorrida e encaminhada à UPA do Satélite. Em outra frente, o Tribunal do Júri de São Raimundo Nonato condenou o policial militar Geovane Andrade da Silva a 21 anos de prisão pelo homicídio de um adolescente em 2024. O caso foi julgado nesta quinta‑feira. No âmbito político, o governador Rafael Fonteles anunciou oito novos nomes para compor seu secretariado, entre eles chefes do Detran e do IASPI, além de cargos nas áreas de transportes, assistência social, logística e saúde. Também nesta sexta‑feira, as desembargadoras Basiliça Alves da Silva e Liana Ferraz de Carvalho tomaram posse como presidente e vice‑presidente do Tribunal Regional do Trabalho da 22ª Região, com cerimônia no Auditório Serra da Capivara, em Teresina. Falando de economia, o Senado Federal aprovou um empréstimo de R$ 306 milhões, convertido de US$ 53 milhões, para financiar o Projeto de Modernização da Gestão Fiscal do Estado, o Profisco III. O governo estadual deverá aportar contrapartida de US$ 5,3 milhões. Em paralelo, o Ministério Público do Trabalho do Piauí alertou que a nova escala 5x2, que entra em vigor na próxima quarta‑feira, garante dois dias de descanso semanal que não podem ser vendidos ou substituídos por pagamento. Passando para a cultura e solidariedade, a campanha Natal Prateado continua arrecadando alimentos, leite e fraldas nas lojas Jelta Fiat de Teresina, Picos e Parnaíba, beneficiando instituições que cuidam de idosos. E, para fechar, a tradição natalina ganha destaque nas casas teresinenses. Vera Santos compartilhou como a montagem da árvore de Natal se transforma a cada ano, renovando cores e enfeites e reunindo a família em torno de memórias afetivas. Por fim, o programa gratuito de Ensino Médio com formação profissional abre 110 vagas no Piauí, parte de uma iniciativa nacional que oferece mais de 2 mil oportunidades em todo o país. Essa é a síntese das principais notícias de hoje. Fiquem ligados, cuidem da saúde, da segurança e da comunidade. Até a próxima edição do Teresina Daily Pulse.",
+  "segments": [
+    {
+      "category": "Saúde",
+      "location": "Zona Leste, Teresina",
+      "headline": "Redução de leitos e falta de ultrassom na Maternidade do Satélite",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Governo do Piauí",
+      "headline": "Governador Rafael Fonteles anuncia oito novos secretários, incluindo Detran e IASPI",
+      "sources": [
+        "G1 Piauí",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Estado do Piauí",
+      "headline": "Concurso unificado da APPM terá mais de 3 mil vagas, editais até 23 de dezembro",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Bairro Madre Teresa, zona Leste, Teresina",
+      "headline": "Proprietária do Bar da Thays é baleada na porta de casa em Madre Teresa",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "SEMEC abre matrícula 2027 para novos alunos da rede municipal",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Estado do Piauí",
+      "headline": "MPT-PI alerta que folgas da escala 5x2 não podem ser vendidas",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cultura",
+      "location": "Teresina",
+      "headline": "Decoração de Natal fortalece tradições familiares em Teresina",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Estado do Piauí",
+      "headline": "Senado aprova empréstimo de R$ 306 milhões para modernização fiscal do Piauí",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Lojas Jelta Fiat em Teresina, Picos e Parnaíba",
+      "headline": "Campanha Natal Prateado arrecada alimentos nas lojas Jelta em Teresina, Picos e Parnaíba",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "São Raimundo Nonato, Piauí",
+      "headline": "Policial militar condenado a 21 anos por homicídio de adolescente em São Raimundo Nonato",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Auditório Serra da Capivara, Teresina",
+      "headline": "Desembargadoras Basiliça Alves e Liana Ferraz assumem direção do TRT-PI",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Educação",
+      "location": "Estado do Piauí",
+      "headline": "Programa gratuito de Ensino Médio com qualificação profissional oferece 110 vagas no Piauí",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
