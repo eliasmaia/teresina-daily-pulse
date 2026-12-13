@@ -1,0 +1,108 @@
+{
+  "guid": "teresina-daily-2026-12-13",
+  "published_at": "2026-12-13T07:00:42.107567-03:00",
+  "episode_title": "Teresina Daily Pulse – 13 de dezembro de 2026",
+  "mp3_filename": "teresina-daily-2026-12-13.mp3",
+  "file_size_bytes": 1618704,
+  "audio_script": "Bom dia, ouvintes da Rádio Teresina. Hoje é domingo, 13 de dezembro de 2026, e eu sou seu apresentador no Teresina Daily Pulse. Vamos ao resumo das principais notícias que marcaram a nossa semana.\n\nComeçando pela política nacional, o presidente Luiz Inácio Lula da Silva adiou, nesta madrugada de sábado, a divulgação da nova composição ministerial. Ele não confirmou a indicação do governador do Piauí, Rafael Fonteles, para o Ministério da Educação, mas manteve a expectativa de que o nome seja anunciado na próxima semana. Lula também reforçou a intenção de ampliar investimentos em inteligência artificial e de incluir partidos do Centrão no governo.\n\nNa saúde, o Ministério da Saúde divulgou que o Piauí chegou ao décimo caso confirmado de Mpox. São seis casos em Teresina, um em Parnaíba, um em Altos e dois envolvendo pacientes do Maranhão e do Ceará atendidos aqui. Além dos 10 confirmados, a Secretaria de Saúde do Piauí ainda investiga 34 suspeitos. A maioria dos casos confirmados está na faixa dos 30 a 39 anos.\n\nEm âmbito estadual, o presidente do Tribunal de Contas do Piauí (TCE-PI) defendeu a nova regulamentação das emendas parlamentares e criticou a destinação de recursos de R$ 1,5 milhão para shows. Ele ressaltou a importância de rastrear cada centavo e de evitar que emendas cheguem a destinos sem identificação clara.\n\nPassando para a segurança pública, a 1ª Vara do Tribunal Popular do Júri de Teresina pronunciou Francisca Vitória Oliveira Silva pelo homicídio de Edmilson Ferreira da Silva, ocorrido em maio de 2025 no bairro Dirceu. O crime aconteceu depois que a vítima se recusou a dar R$ 20 à acusada.\n\nNa mesma zona sul da capital, a Operação Silêncio e Paz, realizada na madrugada de sábado, resultou na apreensão de cocaína, uma arma de fogo e na interdição de um estabelecimento que funcionava como casa de festas no bairro Torquato Neto. Quatro pessoas foram conduzidas, entre elas a proprietária do local, uma mulher com celular roubado e uma adolescente. O consumo de álcool por menores também foi constatado.\n\nEm Hugo Napoleão, a Polícia Militar do Piauí prendeu um homem suspeito de agredir um idoso com um pedaço de madeira. A vítima foi socorrida e encaminhada ao Hospital Municipal Dirceu Arcoverde, em Água Branca. A prisão ocorreu após diligências do 18º Batalhão, que localizou o suspeito no Jardim do Mulato.\n\nNo setor econômico, a Mineradora Icaraí, empresa piauiense, recebeu o selo internacional Great Place to Work e a certificação Impacto Positivo ESG – ODS. Os reconhecimentos destacam as boas práticas da companhia em gestão de pessoas, meio ambiente e responsabilidade social.\n\nA Secretaria de Segurança Pública, por meio do Instituto de Cidadania Digital, inaugurou neste sábado a 254ª Unidade de Serviços Digitais, agora em Lagoa do Piauí. Com isso, o estado garante postos de atendimento em todos os 224 municípios, oferecendo emissão da Carteira de Identidade Nacional e outros serviços diretamente nas cidades.\n\nA Prefeitura de Teresina anunciou que o cadastro municipal de habitação será reaberto na segunda‑feira, dia 14, e ficará aberto permanentemente. O processo é gratuito, online e permitirá que famílias se inscrevam a qualquer momento para participar dos programas habitacionais.\n\nEm um episódio inusitado, o suplente de vereador Inácio Carvalho descreveu sua fuga de cerca de 60 metros durante um ataque de abelhas no bairro Fátima, zona leste. O enxame também feriu a esposa e dois funcionários, e a cadela da família, Lola, acabou falecendo após dois dias de internação.\n\nAinda na capital, dois homens acusados de sequestrar o pastor Elvys Cabral, no bairro Parque São João, receberam liberdade provisória com tornozeleira eletrônica por 90 dias, conforme informou o advogado de defesa.\n\nPara fechar, a Lotofácil 3852 premiou cinco apostas feitas em Teresina. Um bolão recebeu R$ 7.241,12 e quatro apostas simples ganharam R$ 2.413,73 cada. O próximo sorteio acontece hoje, domingo, às 20h.\n\nEssas foram as principais notícias de hoje. Fique ligado na nossa programação e tenha um excelente domingo.",
+  "segments": [
+    {
+      "category": "Política",
+      "location": "Brasil",
+      "headline": "Lula adia anúncio de ministros e mantém Rafael Fonteles como provável futuro ministro da Educação",
+      "sources": [
+        "Cidade Verde",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Teresina, Parnaíba, Altos, Maranhão, Ceará",
+      "headline": "Piauí registra 10 casos confirmados de Mpox e investiga 34 suspeitos",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Piauí",
+      "headline": "Presidente do TCE-PI defende regras de emendas e critica uso de recursos para shows de R$ 1,5 milhão",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Bairro Dirceu, Teresina",
+      "headline": "Júri pronuncia mulher acusada de matar homem que negou dar R$ 20",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Bairro Torquato Neto, Teresina",
+      "headline": "Operação Silêncio e Paz apreende drogas, arma e interdita local de festas na zona sul",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Hugo Napoleão, Piauí",
+      "headline": "PM-PI prende suspeito de agredir idoso com pedaço de madeira",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Piauí",
+      "headline": "Mineradora Icaraí recebe selo Great Place to Work e certificação ESG Impacto Positivo",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Lagoa do Piauí",
+      "headline": "Instituto de Cidadania Digital inaugura 254ª Unidade de Serviços Digitais, cobrindo todos os municípios",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Prefeitura reabre cadastro habitacional com acesso permanente",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Bairro Fátima, Teresina",
+      "headline": "Vereador relata fuga de 60 metros durante ataque de abelhas que matou cadela",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Parque São João, Teresina",
+      "headline": "Suspeitos de sequestro de pastor recebem liberdade provisória com tornozeleira",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Teresina",
+      "headline": "Cinco apostas de Teresina são premiadas na Lotofácil 3852",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
