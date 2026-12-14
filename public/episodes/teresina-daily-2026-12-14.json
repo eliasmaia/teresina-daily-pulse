@@ -1,0 +1,106 @@
+{
+  "guid": "teresina-daily-2026-12-14",
+  "published_at": "2026-12-14T07:00:54.952133-03:00",
+  "episode_title": "Teresina Daily Pulse – Segunda-feira, 14 de dezembro de 2026",
+  "mp3_filename": "teresina-daily-2026-12-14.mp3",
+  "file_size_bytes": 1450224,
+  "audio_script": "Bom dia, Teresina! Hoje é segunda‑feira, 14 de dezembro de 2026, e eu sou seu apresentador do Teresina Daily Pulse. Vamos às principais notícias da nossa região e do país.\n\nComeçando pela segurança pública, o procurador‑geral de Justiça do Maranhão, Danilo de Castro, esteve aqui em Teresina para alertar sobre o avanço das facções criminosas que já cruzam as fronteiras estaduais. Ele destacou a importância da troca de informações e tecnologias entre os Ministérios Públicos do Maranhão, Piauí, Pará e Ceará, reforçando que a cooperação é essencial para conter esse movimento.\n\nNa rodovia PI‑392, em Baixa Grande do Ribeiro, a Polícia Militar, em operação conjunta com o Grupamento de Ribeiro Gonçalves, abordou um ônibus e prendeu uma mulher suspeita de tráfico. Na ação foram apreendidos 50 gramas de cocaína, nove gramas de maconha, dinheiro e um celular. Uma segunda mulher também foi conduzida à delegacia.\n\nEm Parnaíba, o Corpo de Bombeiros encontrou nesta manhã o corpo de Ítalo Moura de Figueiredo, de 23 anos, que havia desaparecido ao pular no Rio Igaraçu no fim de semana passado. Segundo a corporação, o jovem não sabia nadar e havia consumido álcool antes de entrar na água.\n\nAinda em Teresina, na Vila Padre Humberto, a Polícia Militar realizou a Operação Hexágono e prendeu uma mulher de 43 anos suspeita de tráfico de drogas. Durante a ação, um bebê de 11 meses foi encontrado sozinho no imóvel. O Conselho Tutelar já está cuidando da criança.\n\nNo sul do país, as buscas continuam por 15 pescadores desaparecidos após o naufrágio da embarcação Alalunga V, próximo a Tramandaí, no Rio Grande do Sul. A Marinha do Brasil, com apoio da Força Aérea, está trabalhando em uma área de seis mil quilômetros quadrados. Até agora, dez tripulantes foram resgatados e um faleceu.\n\nEm âmbito judicial, a Justiça do Piauí decretou júri popular contra Kawany Maria dos Santos Ferreira, acusada de assassinar o irmão com 19 golpes de faca em outubro de 2025. O pedido de pronúncia foi feito pelo Ministério Público do Piauí.\n\nPassando para a mobilidade e saúde, a quinta edição da Corrida e Caminhada do Ministério Público do Piauí reuniu mais de 500 participantes. O evento, promovido pela Associação Piauiense do Ministério Público, teve como tema \"Trânsito seguro, vidas protegidas\" e encerrou a Semana do Ministério Público.\n\nNo campo social, o projeto Natal Prateado, do grupo Cidade Verde, segue arrecadando alimentos, leite e fraldas para instituições que atendem idosos. As doações podem ser feitas nas lojas Jelta Fiat de Teresina, Picos e Parnaíba. Entre os beneficiados estão o Abrigo São Lucas, a Casa de São José e o Lar das Flores de Maria.\n\nA cultura piauiense também tem destaque. O curta‑metragem \"Caldeirão\", dirigido por Oliveira Júnior, Milena Rocha e Weslley Oliveira, conquistou quatro prêmios em dois festivais: Melhor Filme, Direção e Montagem no V Festival de Cinema de Arapiraca, Alagoas, e Melhor Filme na Mostra Nordeste do SERCINE 12, em Sergipe.\n\nNa gastronomia local, a confeitaria de Teresina lançou o \"cajutone\", um panetone que incorpora doce, suco e castanha de caju, valorizando os sabores regionais na tradição natalina.\n\nNo setor econômico, o Sindilojas do Piauí anunciou que, a partir de 16 de dezembro, as lojas de Teresina passarão a funcionar até as 18h aos sábados. O Sindcom, porém, afirma que ainda não há acordo com os trabalhadores sobre a ampliação do horário.\n\nPor fim, o Ministério das Comunicações regulamentou o CEP Digital, um novo sistema que usa geolocalização e dados demográficos para tornar a identificação de endereços mais precisa em todo o Brasil.\n\nEssas foram as principais notícias de hoje. Continue nos acompanhando para ficar por dentro de tudo que acontece em Teresina e no Piauí. Até a próxima!",
+  "segments": [
+    {
+      "category": "Segurança",
+      "location": "Teresina",
+      "headline": "Procurador do Maranhão alerta avanço de facções e pede união entre MP do PI e MA",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Baixa Grande do Ribeiro",
+      "headline": "Mulher é presa com drogas durante abordagem a ônibus na PI-392",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Parnaíba",
+      "headline": "Corpo de jovem desaparecido é encontrado no Rio Igaraçu, em Parnaíba",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Vila Padre Humberto, Teresina",
+      "headline": "Bebê de 11 meses é encontrado sozinho após prisão de mãe por suspeita de tráfico",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Rio Grande do Sul",
+      "headline": "Buscas continuam por 15 pescadores desaparecidos após naufrágio no RS",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Piauí",
+      "headline": "Júri popular é decretado contra mulher acusada de matar o irmão",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Corrida e caminhada do MPPI reúne mais de 500 participantes",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Projeto Natal Prateado arrecada alimentos e fraldas nas lojas Jelta",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Confeitaria de Teresina lança 'cajutone', panetone com castanha de caju",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Piauí",
+      "headline": "Curta 'Caldeirão' conquista quatro prêmios em festivais de cinema",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Teresina",
+      "headline": "Sindilojas anuncia funcionamento até 18h aos sábados a partir de 16 de dezembro",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Infraestrutura",
+      "location": "Brasil",
+      "headline": "Brasil lança CEP Digital para melhorar identificação de endereços",
+      "sources": [
+        "Cidade Verde"
+      ]
+    }
+  ]
+}
