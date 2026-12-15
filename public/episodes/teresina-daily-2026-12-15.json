@@ -1,0 +1,108 @@
+{
+  "guid": "teresina-daily-2026-12-15",
+  "published_at": "2026-12-15T07:00:41.971001-03:00",
+  "episode_title": "Teresina Daily Pulse – 15 de dezembro de 2026",
+  "mp3_filename": "teresina-daily-2026-12-15.mp3",
+  "file_size_bytes": 1489824,
+  "audio_script": "Bom dia, ouvintes do Teresina Daily Pulse. Hoje é terça-feira, 15 de dezembro de 2026, e eu sou seu apresentador trazendo as principais notícias da nossa região. Começamos com um caso grave que ocorreu em Timon, no Maranhão. Na tarde de segunda-feira, 14, a polícia prendeu um jovem de 19 anos suspeito de ter estuprado uma criança de dez anos no bairro Miguel Arraes. A investigação está a cargo da Delegacia da Mulher de Timon e a prisão foi feita pela 18ª Delegacia Regional. Passando para a capital, a noite de segunda trouxe três homicídios em Teresina. Dois homens foram mortos na Rua Éden, no bairro Alto da Ressurreição, enquanto outro foi abatido na Rua A, no bairro Santa Bárbara. As vítimas foram identificadas como Ferdinan José de Oliveira Silva, Erismar Francisco Gomes e Mario Sergio de Castro Santos Junior. A Polícia Civil segue investigando os casos. Ainda na zona Sul, um homem de 47 anos, Rockylany Sérgio de Sousa e Silva, foi baleado nas costas e morreu na calçada. A motivação ainda não foi esclarecida, mas a polícia continua as buscas. No mesmo sentido de segurança, a Diretoria de Operações de Trânsito da SSP‑PI prendeu, na segunda-feira, um homem com mandado aberto por tráfico de drogas e furto qualificado. A ação ocorreu no bairro Ilhotas, zona Sul, após denúncia de uso de imóvel para consumo e comércio de entorpecentes. O suspeito, identificado pelas iniciais A. B. L., também responde por associação para o tráfico. Em outra ocorrência, o Tribunal de Justiça do Piauí aceitou o pedido do Ministério Público e encaminhou Marcone Nunes ao júri popular por tentativa de homicídio qualificado. O crime aconteceu em junho de 2023, na Avenida Barão de Gurguéia, bairro Tabuleta, após uma briga de trânsito. Agora o caso será julgado pelo Tribunal Popular do Júri. Mudando de assunto, a Fundação Municipal de Saúde anunciou que ambulâncias do Samu serão usadas para transportar gestantes em situações de urgência obstétrica, após o fechamento da Maternidade do Promorar na zona Sudeste. O plano visa garantir atendimento seguro e humanizado para as mulheres em trabalho de parto. No campo da política, hoje a Assembleia Legislativa do Piauí homenageia Wilson Brandão, que se despede após 36 anos de carreira e nove mandatos. O ex‑deputado, do partido Progressistas, não concorreu à reeleição de 2026 e será lembrado por sua trajetória que começou em 1991. Falando de clima, o Piauí registra quatro municípios entre os mais quentes do país em 2026: Oeiras, São João do Piauí, Teresina e Castelo do Piauí. Oeiras chegou a 64 dias com temperaturas acima de 40 graus até o dia 12 de dezembro. Na esfera econômica, a Secretaria da Fazenda do Piauí publicou novas regras para a emissão de documentos fiscais eletrônicos, alinhadas ao Ato Conjunto RFB/CGIBS nº 12/2026, que padroniza 18 tipos de notas e conhecimentos eletrônicos. Por fim, duas iniciativas de serviço público chegam à capital. Primeiro, a Defensoria Pública, em parceria com o Tribunal de Justiça, oferecerá emissão gratuita de segunda via de documentos de registro civil e atendimento jurídico nesta terça, das 8h às 13h, em frente à sede da Prefeitura, no Centro. Segundo, em Luzilândia, no Norte do estado, um homem de 39 anos foi encontrado morto dentro de uma caixa d'água. A polícia investiga afogamento após a companheira relatar uma crise epiléptica que teria provocado a queda. E, ainda em Teresina, a Polícia Civil prendeu um jovem de 18 anos suspeito de participar de um estupro coletivo de uma adolescente de 16 anos. O suspeito, identificado pelas iniciais J.H.R.M.B., foi detido na segunda-feira e outros dois adolescentes também são investigados. Essas foram as principais notícias de hoje. Fique conosco para mais informações ao longo do dia. Boa tarde a todos.",
+  "segments": [
+    {
+      "category": "Segurança",
+      "location": "Timon (MA)",
+      "headline": "Jovem de 19 anos é preso em Timon por estupro de criança de 10 anos",
+      "sources": [
+        "Cidade Verde",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Teresina (Alepi)",
+      "headline": "Wilson Brandão se despede da Assembleia Legislativa após 36 anos",
+      "sources": [
+        "Cidade Verde",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina (Alto da Ressurreição e Santa Bárbara)",
+      "headline": "Três homicídios são registrados em Teresina na noite de segunda-feira",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Teresina (zona Sudeste)",
+      "headline": "FMS usará ambulâncias do Samu para transporte de gestantes em urgência obstétrica",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina (bairro Tabuleta)",
+      "headline": "Acusado de tentativa de homicídio em briga de trânsito segue para júri",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina (bairro Ilhotas)",
+      "headline": "Homem com mandado por tráfico e furto é preso na zona Sul",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Estado do Piauí",
+      "headline": "Piauí tem quatro cidades entre as mais quentes do Brasil em 2026",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Estado do Piauí",
+      "headline": "Sefaz-PI publica novas regras para emissão de documentos fiscais eletrônicos",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Luzilândia (Norte do Piauí)",
+      "headline": "Homem é encontrado morto em caixa d'água; polícia investiga afogamento",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina (Centro)",
+      "headline": "Segunda via de documentos e atendimento jurídico gratuitos nesta terça",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina Sul (zona Sul)",
+      "headline": "Homem de 47 anos é baleado e morre na calçada",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina",
+      "headline": "Jovem de 18 anos é preso suspeito de estupro coletivo de adolescente de 16 anos",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
