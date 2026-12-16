@@ -1,0 +1,110 @@
+{
+  "guid": "teresina-daily-2026-12-16",
+  "published_at": "2026-12-16T07:00:41.392214-03:00",
+  "episode_title": "Teresina Daily Pulse – 16 de dezembro de 2026",
+  "mp3_filename": "teresina-daily-2026-12-16.mp3",
+  "file_size_bytes": 1611792,
+  "audio_script": "Bom dia, ouvintes do Teresina Daily Pulse. Hoje, quarta‑feira, 16 de dezembro de 2026, vamos ao resumo das principais notícias que impactam a nossa cidade e o estado.\n\nComeçamos com a saúde pública. O Ministério da Saúde divulgou que o Piauí registrou o 12º caso confirmado de Mpox. São oito pacientes entre 30 e 39 anos, três entre 18 e 29 e um entre 40 e 49. Além disso, as autoridades da Sesapi investigam outros 44 suspeitos que apresentam sintomas compatíveis. O acompanhamento continua, e a população deve ficar atenta aos sinais da doença.\n\nNa segurança, a polícia prendeu um casal suspeito de assassinar um homem em situação de rua na Teresina Sul. A vítima, Rocklany Sérgio de Sousa e Silva, de 47 anos, foi encontrada com um tiro nas costas. Os suspeitos, Deane Hemilly Santos e Dalysson Gomes, foram capturados em um hotel no Centro após análise de imagens de câmeras. Na ação, a polícia apreendeu também uma pequena quantidade de drogas.\n\nPassando para a economia, os sindicatos dos comerciários e lojistas de Teresina fecharam acordo para a transição da jornada 5x2. A partir de hoje, os estabelecimentos terão 90 dias para escolher entre duas opções de horário, reduzindo a carga semanal de 44 para 42 horas. A medida deve impactar principalmente os três shoppings do Centro de Teresina.\n\nAinda no âmbito econômico, o preço do botijão de gás de 13 kg pode subir para até R$ 140 a partir desta quarta‑feira, segundo o presidente do Sindigás, Valtercides Sousa. O aumento estimado é de cerca de R$ 5, mas pode variar conforme os custos de cada revendedor.\n\nEm alerta de segurança digital, o delegado Humberto Mácola, do DRCC, avisou sobre um novo golpe que usa falsos avisos de bloqueio do Bolsa Família. As mensagens chegam por WhatsApp ou e‑mail e direcionam as vítimas a um site fraudulento que imita o Sisbajud, roubando dados bancários. Fique atento e nunca clique em links suspeitos.\n\nNa política, o governador Rafael Fonteles anunciou mudanças no secretariado que afetam a Assembleia Legislativa do Piauí e a Câmara Municipal de Teresina. Cinco deputados estaduais e quatro vereadores deixarão seus cargos para assumir novas funções, representando quase 17 % das cadeiras da ALE.\n\nEm ação solidária, o Sesc, em parceria com a TV Cidade Verde, entregou alimentos à Associação Casa Esperança e Vida, no bairro Monte Castelo. A campanha Natal Sem Fome contou com a participação de colaboradores, clientes e fornecedores, reforçando o espírito de solidariedade nesta época.\n\nTambém no âmbito social, o projeto Natal Prateado lançou o Mural dos Sonhos, que reúne pedidos de pessoas com 60 anos ou mais em todo o Piauí. Entre os desejos estão viagens, cadeiras de rodas, tratamentos dentários e até bicicletas, mostrando a força da comunidade em apoiar seus idosos.\n\nEm outra ocorrência de segurança, um homem foi conduzido à delegacia após ser flagrado agredindo um cachorro com um tijolo em São Raimundo Nonato, no Sudoeste do Piauí. O suspeito alegou que o animal teria calazar, mas não apresentou laudo veterinário.\n\nA Polícia Federal cumpriu, nesta terça‑feira, mandado de busca e apreensão em uma fazenda em Sebastião Barros, ligada ao ex‑governador do Distrito Federal, Ibaneis Rocha. A ação faz parte da Operação Compliance Zero, que investiga supostas fraudes no Banco Master.\n\nAinda na segurança, a Delegacia de Proteção à Criança e ao Adolescente de Teresina prendeu um homem acusado de estuprar a própria enteada desde os 11 anos, engravidando‑a aos 13. A vítima, agora com 16 anos, deu à luz aos 14. O suspeito foi detido na manhã de hoje e será submetido a exame de DNA.\n\nPor fim, no clima, a cidade de Oeiras registrou mais de 60 dias com temperaturas acima de 40 °C em 2026, dobrando a conta de luz das famílias e triplicando a procura por climatizadores. O calor extremo tem mudado a rotina dos moradores, que enfrentam faturas de energia muito mais altas.\n\nEssas foram as principais notícias de hoje. Continue conosco para mais informações ao longo do dia. Até a próxima, aqui no Teresina Daily Pulse.",
+  "segments": [
+    {
+      "category": "Saúde",
+      "location": "Estado do Piauí",
+      "headline": "Piauí confirma 12º caso de Mpox e investiga 44 suspeitos",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Bairro Teresina Sul, zona Sul de Teresina",
+      "headline": "Casal suspeito de assassinar homem em situação de rua é preso",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Centro de Teresina",
+      "headline": "Comércio de Teresina tem 90 dias para adaptar jornada 5x2",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Estado do Piauí",
+      "headline": "Botijão de gás de 13 kg pode subir para até R$ 140 a partir de hoje",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Estado do Piauí",
+      "headline": "Golpe usa falso bloqueio do Bolsa Família para enganar beneficiários",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Assembleia Legislativa do Piauí e Câmara Municipal de Teresina",
+      "headline": "Secretariado de Rafael Fonteles traz mudanças na ALE e na CMT",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Bairro Monte Castelo, zona Sul de Teresina",
+      "headline": "Sesc doa alimentos à Associação Casa Esperança e Vida",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Estado do Piauí",
+      "headline": "Projeto Natal Prateado realiza Mural dos Sonhos para idosos",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Grota dos Pereira, São Raimundo Nonato, Sudoeste do Piauí",
+      "headline": "Homem é conduzido por agredir cachorro com tijolo em São Raimundo Nonato",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Sebastião Barros, Sul do Piauí",
+      "headline": "PF cumpre busca em fazenda ligada a Ibaneis Rocha no Piauí",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina",
+      "headline": "Suspeito de estuprar enteada desde 11 anos e engravidá‑la aos 13 é preso",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Oeiras, Centro‑Sul do Piauí",
+      "headline": "Calor extremo em Oeiras dobra conta de luz e triplica demanda por climatizadores",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
