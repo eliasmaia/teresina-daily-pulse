@@ -1,0 +1,77 @@
+{
+  "guid": "teresina-daily-2026-12-17",
+  "published_at": "2026-12-17T07:00:56.050215-03:00",
+  "episode_title": "Teresina Daily Pulse: Diplomação dos Eleitos, Orçamento de 2027 e Alerta de Saúde",
+  "mp3_filename": "teresina-daily-2026-12-17.mp3",
+  "file_size_bytes": 1138320,
+  "audio_script": "Bom dia, Teresina! Começa agora o Teresina Daily Pulse desta quinta-feira, 17 de dezembro de 2026, com os principais destaques da capital e de todo o estado. O cenário político esteve movimentado ontem à noite no auditório do Tribunal de Justiça do Piauí, no bairro São Raimundo, zona Sudeste da capital. O Tribunal Regional Eleitoral realizou a cerimônia de diplomação de 66 eleitos no último pleito geral, incluindo parlamentares titulares e suplentes, os senadores Marcelo Castro e Júlio César, e o governador reeleito Rafael Fonteles. Durante seu discurso, Fonteles se emocionou ao lado da família, celebrou a votação expressiva em 221 municípios e agradeceu o apoio do presidente Luiz Inácio Lula da Silva. Presente ao ato, o ministro Wellington Dias comentou as expectativas sobre a reforma ministerial e destacou a relevância política do Piauí no governo federal. Ainda no Poder Legislativo, a Assembleia Legislativa do Piauí aprovou ontem o Projeto de Lei Orçamentária Anual para 2027, com previsão orçamentária geral de 39 bilhões de reais. As pastas de Administração e Previdência, Educação e Planejamento lideram os maiores volumes de recursos, enquanto Segurança Pública e Polícia Militar contam com fatias superiores a 900 milhões de reais cada. Em ato complementar de planejamento, o Governo do Estado divulgou decreto com oito pontos facultativos para os servidores em 2027, garantindo o funcionamento regular dos serviços essenciais. Na área da saúde, a Fundação Municipal de Saúde de Teresina intensificou o monitoramento de contatos próximos de pacientes infectados por Mpox. O estado contabiliza 17 casos confirmados da doença neste ano, sendo 14 deles registrados em Teresina, além de diagnósticos em Altos e Parnaíba. A vigilância epidemiológica acompanha os familiares para conter a circulação do vírus. Na segurança pública, a Polícia Militar efetuou a prisão de um jovem de 22 anos no bairro Árvores Verdes, zona Leste de Teresina. Segundo informações do Comando de Policiamento Especializado, o indivíduo é investigado por envolvimento com grupo criminoso e ameaças a entregadores na região, e o policiamento no setor segue reforçado pela Secretaria de Segurança Pública. No ensino superior, os cursos de Medicina de sete instituições públicas e privadas do Piauí obtiveram notas 3 e 4 no Exame Nacional de Avaliação da Formação Médica, divulgado ontem pelo Inep, demonstrando padrão adequado de desempenho. Em ação de solidariedade, a campanha Natal Prateado, promovida pelo grupo Cidade Verde, recebe doações de leite, alimentos e fraldas geriátricas em lojas da Jelta Fiat em Teresina, Picos e Parnaíba para apoiar entidades como o Abrigo São Lucas e o Lar das Flores de Maria. E para descontrair, uma pizzaria de Teresina virou assunto nas redes sociais após lançar sabores bem originais, que incluem pequi, piaba frita e pé de galinha, gerando milhares de interações na internet. O Teresina Daily Pulse termina aqui. Tenha uma excelente quinta-feira e até a próxima edição.",
+  "segments": [
+    {
+      "category": "Política",
+      "location": "Teresina, bairro São Raimundo",
+      "headline": "TRE do Piauí diploma 66 eleitos em solenidade no Tribunal de Justiça",
+      "sources": [
+        "Cidade Verde",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Teresina",
+      "headline": "Assembleia Legislativa aprova Orçamento de 39 bilhões de reais para 2027",
+      "sources": [
+        "Cidade Verde",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Piauí",
+      "headline": "Governo estadual estabelece oito pontos facultativos para o calendário de 2027",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Teresina",
+      "headline": "Piauí soma 17 casos de Mpox e Fundação Municipal de Saúde monitora contatos na capital",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina, bairro Árvores Verdes",
+      "headline": "Polícia prende suspeito de ameaçar entregadores na zona Leste de Teresina",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Piauí",
+      "headline": "Cursos de Medicina do Piauí alcançam conceitos 3 e 4 no Enamed 2026",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Campanha Natal Prateado arrecada donativos para instituições de acolhimento de idosos",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Pizzaria teresinense viraliza na internet com sabores de pequi, piaba e pé de galinha",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
