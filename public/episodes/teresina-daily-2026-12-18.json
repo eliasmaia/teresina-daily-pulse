@@ -1,0 +1,107 @@
+{
+  "guid": "teresina-daily-2026-12-18",
+  "published_at": "2026-12-18T07:00:36.924777-03:00",
+  "episode_title": "Teresina Daily Pulse – Segurança, Saúde e Economia em foco nesta sexta, 18/12/2026",
+  "mp3_filename": "teresina-daily-2026-12-18.mp3",
+  "file_size_bytes": 1536048,
+  "audio_script": "Bom dia, Teresina! Hoje é sexta‑feira, 18 de dezembro de 2026, e você está sintonizado no Teresina Daily Pulse. Vamos ao resumo das principais notícias que impactam a nossa cidade e o estado.\n\nComeçando com segurança pública, a Secretaria de Segurança Pública do Piauí encerrou nesta quinta a nova fase da Operação Cerco Fechado. Foram 232 prisões em 52 municípios, 233 mandados de busca cumpridos, 148 celulares, 43 armas e 24 veículos apreendidos, além de mais de meio milhão de reais em bens e valores. A ação visou crimes como homicídio, tráfico, estupro, violência doméstica, furto e roubo.\n\nAinda na área de segurança, a Polícia Militar prendeu quatro suspeitos ligados aos homicídios ocorridos na Avenida Maranhão, em Teresina. O caso envolve o assassinato de um adolescente de 16 anos em um lava‑jato próximo ao Centro Administrativo e tiros em um posto de gasolina no bairro Matinha. Um dos suspeitos chegou ao 9º Batalhão com ferimento na perna e foi socorrido pelo SAMU.\n\nEm Timon, no Maranhão, um jovem de 20 anos, conhecido como \"Vela Branca\", foi executado a tiros no cruzamento das ruas 24 e 100. A Polícia Militar isolou a área e o Instituto de Criminalística do Maranhão está investigando o caso. O delegado Otávio Chaves informou que a vítima trabalhava como motorista de aplicativo.\n\nNa justiça, a 1ª Câmara Especializada Criminal do Tribunal de Justiça do Piauí manteve a decisão que livrou Walber Anderson Portela Mendonça de ir a júri popular e mudou a acusação contra Junno Pinheiro Campos de Sousa para homicídio culposo, referente a um racha que matou João Vitor Oliveira Campos Sousa em 2019, na Avenida Raul Lopes, zona Leste de Teresina.\n\nO secretário de Segurança Pública, Antonio Luiz, anunciou que em 2027 o SSP vai avaliar risco em mais de 100 mil estudantes, reforçar o policiamento comunitário e ampliar ações educativas nas escolas, como parte da estratégia de prevenção à criminalidade.\n\nPassando para iniciativas sociais, o projeto Natal Prateado, do grupo Cidade Verde, lançou o Mural dos Sonhos, que coleta pedidos de idosos com 60 anos ou mais em todo o Piauí. Entre os desejos estão viagens, cadeiras de rodas, bicicletas e tratamentos de saúde, reforçando a solidariedade no período natalino.\n\nNa capital, mensagens de ameaça contra entregadores circularam nas redes sociais, alegando risco de morte em bairros da zona Leste, como Santa Bárbara. A Secretaria de Segurança Pública classificou as mensagens como fake news e informou que não há denúncia formal de entregadores ameaçados.\n\nEm dados do IBGE, 89 mil piauienses realizaram trabalho voluntário em 2025, a quarta maior proporção do Nordeste. O maior engajamento foi entre pessoas de 25 a 49 anos e entre os que têm ensino superior completo.\n\nNa economia, deputados aprovaram projeto que pode reduzir a alíquota do ICMS de 22,5% para 21% até 2030, com início da diminuição em 2028. A mudança será gradual, mantendo 22,5% em 2027.\n\nEm saúde, a Secretaria de Estado da Saúde informou que o estoque de vacinas contra mpox está zerado no Piauí. O Ministério da Saúde enviará 25 mil doses a partir de hoje, atendendo também a Teresina, que registra 22 casos. Ainda sobre mpox, um bebê de oito meses foi diagnosticado na UPA Promorar, na zona Sul, após ser levado por seus pais de um abrigo para venezuelanos no bairro Tabuleta. O bebê está em isolamento e apresenta bom estado geral.\n\nPor fim, a Universidade Federal do Piauí divulgou pesquisa que transforma aguapés do Rio Poti em biogás, gerando energia limpa a partir de resíduos de tilápias e das próprias plantas. O projeto pode abastecer cozinhas, veículos e gerar eletricidade.\n\nEssas foram as principais notícias de hoje. Continue conosco para mais informações ao longo do dia. Eu sou seu apresentador, e este foi o Teresina Daily Pulse. Até a próxima.",
+  "segments": [
+    {
+      "category": "Segurança",
+      "location": "Estado do Piauí",
+      "headline": "Operação Cerco Fechado encerra fase com 232 presos e mais de R$ 575 mil apreendidos",
+      "sources": [
+        "Cidade Verde",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Avenida Maranhão, Teresina",
+      "headline": "Quatro suspeitos são presos por homicídios na Avenida Maranhão, em Teresina",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Timon, Maranhão",
+      "headline": "Motorista de aplicativo é morto a tiros no cruzamento das ruas 24 e 100 em Timon",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Justiça",
+      "location": "Avenida Raul Lopes, Teresina",
+      "headline": "TJ-PI altera acusação e livra réu de júri em caso de racha que matou motorista",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Estado do Piauí",
+      "headline": "Secretário da SSP planeja avaliar risco em 100 mil estudantes para prevenção à criminalidade",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Piauí",
+      "headline": "Projeto Natal Prateado reúne pedidos de sonhos de idosos no Mural dos Sonhos",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Zona Leste de Teresina, bairro Santa Bárbara",
+      "headline": "Mensagens falsas de ameaça provocam suspensão de entregas em bairros da zona Leste",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Estado do Piauí",
+      "headline": "IBGE registra 89 mil piauienses em trabalho voluntário em 2025",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Estado do Piauí",
+      "headline": "Alíquota do ICMS no Piauí pode cair para 21% até 2030",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Estado do Piauí",
+      "headline": "Estoque de vacinas contra mpox está zerado no Piauí; novo lote será enviado",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Rio Poti, UFPI",
+      "headline": "UFPI desenvolve biogás a partir de aguapés do Rio Poti",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "UPA Promorar, Zona Sul, Teresina",
+      "headline": "Bebê de oito meses é diagnosticado com mpox na UPA de Teresina",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
