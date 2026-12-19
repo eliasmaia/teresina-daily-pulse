@@ -1,0 +1,86 @@
+{
+  "guid": "teresina-daily-2026-12-19",
+  "published_at": "2026-12-19T07:00:37.750562-03:00",
+  "episode_title": "Teresina Daily Pulse: Nomeações na Saúde, Mudanças na Gestão Municipal e Destaques do Fim de Semana no Piauí",
+  "mp3_filename": "teresina-daily-2026-12-19.mp3",
+  "file_size_bytes": 1253232,
+  "audio_script": "Bom dia, Teresina. Hoje é sábado, 19 de dezembro de 2026, e você acompanha agora o Teresina Daily Pulse, com os principais fatos que movimentam a nossa capital e todo o Piauí. Começamos com uma notícia importante para o serviço público da capital. O prefeito Sílvio Mendes assinou ontem a nomeação de duzentos e dezessete novos servidores aprovados no concurso da Fundação Municipal de Saúde, certame realizado em 2024. A convocação ocorreu na reta final do prazo de validade e, segundo a gestão municipal, o quadro da saúde em Teresina já recebeu mais de mil e quinhentos novos profissionais durante o atual mandato. No cenário político local, o prefeito confirmou que o senador Ciro Nogueira deve deixar na próxima segunda-feira o comando da Secretaria Municipal de Articulação Institucional. O senador permaneceu apenas onze dias à frente da pasta e retorna a Brasília para concluir as atividades de seu mandato parlamentar. A prefeitura ainda não definiu quem assumirá a cadeira na secretaria. Na área médica em Teresina, o Hospital de Urgência de Teresina, o HUT, registrou um gesto marcante de solidariedade. A equipe realizou uma captação de múltiplos órgãos de uma jovem de treze anos, vítima de acidente de moto, após autorização da família. Foram doados rins, fígado, córneas e válvulas cardíacas, procedimentos que vão beneficiar seis pessoas na fila de espera, marcando a segunda captação pediátrica da história da instituição. No âmbito judicial, o Ministério Público do Piauí, por meio da procuradora de Justiça Zélia Saraiva Lima, recorreu para anular o veredicto e exigir um novo julgamento pelo Tribunal do Júri contra Anderson Figueiredo Amaral. O réu havia sido condenado por esfaquear a ex-companheira Nathalia Cantuário em julho de 2023, mas teve a pena reduzida pelo Tribunal de Justiça para regime semiaberto. O Ministério Público contesta a decisão e pede a realização de um novo julgamento. Na crônica policial da capital, um homem foi baleado nas proximidades da praça do bairro Satélite, na zona Leste. Imagens de redes sociais registraram a vítima sendo socorrida em uma motocicleta até a Unidade de Pronto Atendimento da região. A Polícia Militar esteve na UPA do Satélite e informou que o paciente recebeu os cuidados de emergência e não corre risco de morrer. No trânsito das rodovias, a Polícia Rodoviária Federal atendeu a uma colisão entre um veículo de carga e uma motocicleta na BR-343, na altura do município de Altos. O acidente resultou em uma vítima fatal e gerou retenção no fluxo sentido Teresina a Altos durante a tarde de ontem. Pelo interior do estado, a Sala de Monitoramento da Secretaria do Meio Ambiente e Recursos Hídricos do Piauí confirmou temporais atípicos com chuva de granizo em municípios como Padre Marcos, João Costa e Alvorada do Gurguéia. Moradores registraram pedras de gelo caindo em meio à forte ventania. Em tom de solidariedade, a campanha Natal Prateado, do grupo Cidade Verde, segue com pontos de coleta de leite, alimentos e fraldas nas lojas Jelta Fiat em Teresina, Picos e Parnaíba, direcionando ajuda ao Abrigo São Lucas e ao Lar das Flores de Maria. E no litoral piauiense, destaque inspirador para Rosa Patriota, de sessenta anos, que trabalha na praia da Pedra do Sal em Parnaíba e acaba de conquistar uma vaga em Ciências Sociais após tentar o Enem cinco vezes. Ficamos por aqui. Tenha um excelente sábado e até a nossa próxima edição.",
+  "segments": [
+    {
+      "category": "Saúde",
+      "location": "Teresina",
+      "headline": "Prefeito Sílvio Mendes assina nomeação de 217 aprovados no concurso da Fundação Municipal de Saúde",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Teresina",
+      "headline": "Ciro Nogueira deve deixar Secretaria de Articulação Institucional da capital após onze dias no cargo",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Teresina",
+      "headline": "HUT realiza captação de múltiplos órgãos de paciente pediátrica para beneficiar seis pessoas",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina",
+      "headline": "Ministério Público pede novo julgamento de acusado de esfaquear ex-companheira após redução de pena",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina",
+      "headline": "Homem é socorrido em UPA após ser baleado no bairro Satélite na zona Leste",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Infraestrutura",
+      "location": "Altos",
+      "headline": "Acidente grave na BR-343 causa morte e interdita parcialmente rodovia entre Teresina e Altos",
+      "sources": [
+        "G1 Piauí",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Padre Marcos, João Costa e Alvorada do Gurguéia",
+      "headline": "Semarh confirma temporais com chuva de granizo em municípios do Sul e Sudeste piauiense",
+      "sources": [
+        "Cidade Verde",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina, Picos e Parnaíba",
+      "headline": "Campanha Natal Prateado arrecada donativos para instituições de acolhimento a idosos",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Educação",
+      "location": "Parnaíba",
+      "headline": "Comerciante de sessenta anos conquista vaga na universidade pública no litoral piauiense",
+      "sources": [
+        "Cidade Verde"
+      ]
+    }
+  ]
+}
