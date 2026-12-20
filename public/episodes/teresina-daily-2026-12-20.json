@@ -1,0 +1,110 @@
+{
+  "guid": "teresina-daily-2026-12-20",
+  "published_at": "2026-12-20T07:00:38.285639-03:00",
+  "episode_title": "Teresina Daily Pulse – Domingo, 20 de dezembro de 2026",
+  "mp3_filename": "teresina-daily-2026-12-20.mp3",
+  "file_size_bytes": 1691856,
+  "audio_script": "Bom dia, ouvintes da Teresina Daily Pulse. Hoje é domingo, 20 de dezembro de 2026, e vamos ao resumo das principais notícias que marcaram a nossa região nas últimas 24 horas. Começamos com um caso de violência doméstica que chocou o Sul do Piauí. Na madrugada de sábado, um homem identificado como Charles Oliveira foi preso em Dirceu Arcoverde após matar a própria esposa, Joelma de Sousa Rosendo, na frente do filho do casal, próximo à quadra de esportes do centro municipal. As imagens das câmeras de segurança confirmaram o crime, que ocorreu enquanto o casal consumia bebidas alcoólicas. \nEm Timon, no Maranhão, uma tragédia familiar aconteceu. Uma criança de 1 ano e 7 meses morreu depois de ser atacada por um cachorro pertencente ao pai. A mãe também foi ferida e segue em observação no Hospital Alarico Nunes Pacheco. A Delegacia Regional de Timon confirmou o ocorrido. \nNo Norte do Piauí, o trânsito trouxe mais uma fatalidade. João de Deus Oliveira do Carmo, de 71 anos, perdeu a vida em um acidente entre um caminhão betoneira e sua caminhonete, no bairro São Cristóvão, em Barras. O choque fez a caminhonete sair da pista e cair em uma ribanceira. Equipes do SAMU, do Grupo de Atendimento Voluntário e dos bombeiros foram acionados, mas o homem morreu no local. \nO clima do estado segue crítico. O INMET emitiu alertas de baixa umidade, onda de calor e tempestade para mais de 170 municípios. As tempestades devem alcançar Miguel Alves, Palmeirais e Santa Filomena, com chuvas de até 30 milímetros por hora e ventos de 40 a 60 km/h. No sudoeste, a onda de calor traz temperaturas cerca de 5°C acima da média, situação que se arrasta desde o dia 9 de dezembro. \nEm Teresina, a Guarda Civil Municipal realizou uma operação no Centro, na Rua Álvaro Mendes. Uma cadela farejadora ajudou a localizar 161 invólucros de crack, dinheiro e outros objetos em um casebre abandonado. O casal encontrado foi conduzido à Central de Flagrantes, reforçando o combate ao tráfico de drogas na capital. \nA justiça também tem movimentação. A audiência de instrução contra João Henrique Campelo de Carvalho, acusado de atropelar e matar o vigilante Luciano de Sousa Carvalho na BR-343, foi remarcada para 17 de março de 2027, às 9h, na 1ª Vara do Tribunal Popular do Júri de Teresina. O adiamento ocorreu por impossibilidade do magistrado. \nUm levantamento do IBGE mostrou que 15% dos piauienses de 14 anos ou mais trabalham para consumo próprio, o maior índice do país. São cerca de 405 mil pessoas que cultivam, pescam, criam animais ou produzem carvão para uso familiar. \nNo âmbito social, o projeto Natal Prateado, do grupo Cidade Verde, continua a arrecadar alimentos, leite e fraldas geriátricas nas lojas Jelta Fiat de Teresina, Picos e Parnaíba. As doações serão destinadas a instituições como o Abrigo São Lucas, a Casa de São José e o Lar das Flores de Maria, que atendem idosos. \nNa política, a Justiça autorizou o vereador Jacinto Costa Moraes, do MDB, condenado a 25 anos por estupro de vulnerável, a votar por videoconferência na eleição da Mesa Diretora da Câmara de Bom Princípio. Ele cumpre prisão domiciliar desde fevereiro de 2026 e está afastado das atividades do mandato. \nA segurança pública de Teresina também foi destaque. Um adolescente de 17 anos foi apreendido com duas pistolas após um ataque a tiros contra um jovem mecânico no bairro Satélite, Zona Leste. A vítima foi socorrida com vida. A polícia encontrou ainda uma motocicleta, capacete e roupas semelhantes às do suspeito. \nEm outra história de saúde, a chef Lorena Dayse compartilhou nas redes sociais a angústia de ter sua filha de 15 anos, Maria Luísa Magalhães, submetida a uma traqueostomia de emergência. A adolescente luta contra leucemia mieloide aguda e pneumonia, e recebeu 18 bolsas de plaquetas durante o procedimento. \nPor fim, em Picos, um idoso de 72 anos, Salustiano José Ferreira, morreu atropelado por um caminhão na BR-316, na Avenida Senador Helvídio Nunes de Barros. Testemunhas relataram que ele caminhava embriagado pelo acostamento quando foi atingido. \nEssas foram as principais notícias de hoje. Fiquem atentos às atualizações e cuidem da sua segurança. Até a próxima edição do Teresina Daily Pulse.",
+  "segments": [
+    {
+      "category": "Segurança",
+      "location": "Dirceu Arcoverde",
+      "headline": "Homem é preso por feminicídio de esposa na frente do filho em Dirceu Arcoverde",
+      "sources": [
+        "Cidade Verde",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Timon, Maranhão",
+      "headline": "Criança de 1 ano e 7 meses morre após ataque de cão em Timon",
+      "sources": [
+        "Cidade Verde",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Mobilidade",
+      "location": "Barras, Norte do Piauí",
+      "headline": "Homem morre em colisão entre caminhão betoneira e caminhonete em Barras",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Clima",
+      "location": "Piauí",
+      "headline": "Piauí sob alertas de baixa umidade, onda de calor e tempestade",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Centro, Teresina (Rua Álvaro Mendes)",
+      "headline": "Cadela farejadora ajuda polícia a apreender 161 invólucros de crack e dinheiro em ação no Centro de Teresina",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Justiça",
+      "location": "Teresina (1ª Vara do Tribunal Popular do Júri)",
+      "headline": "Audiência de acusado de atropelar vigilante em Teresina remarcada para 17 de março de 2027",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Piauí",
+      "headline": "IBGE revela que 15% dos piauienses trabalham para consumo próprio, maior taxa nacional",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Sociedade",
+      "location": "Teresina, Picos e Parnaíba (lojas Jelta Fiat)",
+      "headline": "Projeto Natal Prateado arrecada alimentos, leite e fraldas em lojas Jelta Fiat de Teresina, Picos e Parnaíba",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Bom Princípio do Piauí",
+      "headline": "Justiça autoriza vereador condenado por estupro a votar em eleição da Mesa da Câmara de Bom Princípio",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Bairro Satélite, Zona Leste de Teresina",
+      "headline": "Adolescente de 17 anos é apreendido com pistola após tentativa de homicídio em Teresina",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Teresina (hospital particular)",
+      "headline": "Chef Lorena Dayse relata angústia após filha de 15 anos passar por traqueostomia de emergência",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Picos, BR-316",
+      "headline": "Idoso de 72 anos morre atropelado por caminhão na BR-316, em Picos",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
