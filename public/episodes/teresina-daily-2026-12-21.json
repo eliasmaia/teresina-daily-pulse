@@ -1,0 +1,107 @@
+{
+  "guid": "teresina-daily-2026-12-21",
+  "published_at": "2026-12-21T07:00:46.130226-03:00",
+  "episode_title": "Teresina Daily Pulse – Segunda-feira, 21 de dezembro de 2026",
+  "mp3_filename": "teresina-daily-2026-12-21.mp3",
+  "file_size_bytes": 1780560,
+  "audio_script": "Bom dia, ouvintes do Teresina Daily Pulse. Hoje é segunda-feira, 21 de dezembro de 2026, são 07h00 e vamos ao resumo das principais notícias que impactam a nossa cidade e o estado do Piauí. Começamos com um triste acidente de trânsito na zona Leste de Teresina. Na tarde de domingo, um motociclista, ainda não identificado, perdeu a vida na Avenida Dom Severino após colidir com um veículo que fazia retorno. Testemunhas gravaram o momento e apontam que o motociclista trabalhava como entregador por aplicativo. As autoridades ainda investigam a dinâmica do acidente. Em outra frente da justiça, a 1ª Vara do Tribunal Popular do Júri de Teresina condenou Vilson Junior Gonçalves de Oliveira a 10 anos e 10 meses de prisão pelo assassinato do cunhado, Estanley Ronnyelson Nogueira Lopes, ocorrido em fevereiro de 2024. O juiz Ronaldo Paiva Nunes Marreiros também determinou o pagamento de R$ 100 mil de indenização à família da vítima. Passando para o clima, o Instituto Nacional de Meteorologia manteve o alerta de baixa umidade do ar para 174 municípios do Piauí, válido até as 22h de hoje. A umidade deve ficar entre 20% e 30%, o que aumenta o risco de desconforto respiratório. O Inmet recomenda hidratação constante, evitar esforço físico intenso nas horas mais secas e reduzir a exposição ao sol nos períodos de pico. No âmbito tributário, o Governo do Piauí divulgou os descontos para o IPVA 2027. Quem pagar em janeiro tem 10% de abatimento, 6% em fevereiro e 3% em março, conforme decreto assinado em 18 de dezembro. Essa medida visa incentivar o pagamento antecipado e aliviar o bolso dos contribuintes. Falando de obras, o governador Rafael Fonteles esteve em Betânia do Piauí no sábado para inaugurar a pavimentação de 46,3 quilômetros da PI-459, que liga Betânia a Paulistana. A obra, com investimento de R$ 12,9 milhões, foi executada pelo DER. Na mesma visita, o governador entregou a pavimentação da Avenida Padre Cícero e de outras vias urbanas, além de autorizar duas barragens nos municípios de Emparedado e Suspiro, com investimento de R$ 4 milhões para ampliar a disponibilidade de água na região. No trânsito rodoviário, a Polícia Rodoviária Federal registrou a morte de Salustiano José Ferreira, 72 anos, atropelado no km 314 da BR-316, no bairro Junco, em Picos. Testemunhas apontam que um veículo de carga de grande porte pode estar envolvido. A PRF segue buscando imagens de câmeras e informações para identificar o motorista que fugiu do local. No extremo sul do estado, a construção da Barragem Atalaia avança e já ultrapassa 70% de execução. O projeto, coordenado pelo Idepi, tem investimento superior a R$ 110 milhões e deve melhorar significativamente a disponibilidade hídrica para os municípios de Sebastião Barros e Corrente. Em segurança urbana, a Polícia Militar de Teresina prendeu um suspeito de tráfico de drogas na tarde de sábado, durante patrulha da Operação CGFRON na Avenida Cajuína. Foram apreendidos sete tabletes de substância semelhante à maconha. O homem foi conduzido à delegacia para as providências legais. No campo da saúde, empresas piauianas lançaram campanhas com sorteios de relógios, joias e outros prêmios para estimular doações de sangue à adolescente Maria Luísa Magalhães, filha da chef Lorena Dayse, que luta contra leucemia mieloide aguda. As iniciativas buscam ampliar a rede de doadores e garantir o suprimento de plaquetas e sangue para o tratamento da jovem, internada em hospital particular de Teresina. Em Floriano, um ataque a tiros contra um carro deixou uma mulher morta e um homem ferido no bairro Manguinha. O 3º Batalhão da Polícia Militar respondeu ao chamado por volta das 22h20 e encontrou o veículo com múltiplas marcas de disparos. As investigações continuam para identificar os responsáveis. Ainda na pauta de violência, a cidade de Dirceu Arcoverde foi palco de um crime brutal: Joelma de Sousa Rosendo foi assassinada a facadas na madrugada de sábado, enquanto seu companheiro, Charles Antunes, carregava um bebê no colo. O suspeito foi preso poucas horas depois, após registro de vídeo pela Polícia Militar. Por fim, para quem busca uma oportunidade no serviço público, a Receita Federal abriu hoje, segunda-feira, as inscrições para o concurso que oferece 146 vagas e salários iniciais de até R$ 22.921,71. As inscrições vão até 4 de fevereiro de 2027 e as provas estão previstas para 21 de março de 2027, inclusive em Teresina. Essa é a nossa edição de hoje. Fique atento às atualizações e tenha um excelente dia.",
+  "segments": [
+    {
+      "category": "Segurança",
+      "location": "Zona Leste de Teresina",
+      "headline": "Motociclista morre em acidente na Avenida Dom Severino",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina",
+      "headline": "Homem condenado a 10 anos e 10 meses por matar cunhado com punhal",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Piauí (174 municípios)",
+      "headline": "Inmet mantém alerta de baixa umidade do ar até 22h de hoje",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Piauí",
+      "headline": "Governo define descontos de até 10% no IPVA 2027",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Infraestrutura",
+      "location": "Betânia do Piauí e Paulistana",
+      "headline": "Governador Rafael Fonteles inaugura pavimentação da PI-459",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Picos, bairro Junco, BR-316",
+      "headline": "Idoso de 72 anos morre atropelado na BR-316",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Infraestrutura",
+      "location": "Sebastião Barros e Corrente, sul do Piauí",
+      "headline": "Barragem Atalaia supera 70% de execução",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Avenida Cajuína, Teresina",
+      "headline": "PM prende suspeito de tráfico de drogas na Cajuína",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Teresina",
+      "headline": "Campanhas com sorteios incentivam doações de sangue à filha da chef Lorena Dayse",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Floriano, bairro Manguinha",
+      "headline": "Mulher morre e homem fica ferido em ataque a tiros contra carro",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Dirceu Arcoverde",
+      "headline": "Mulher assassinada a facadas por companheiro com bebê no colo",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Teresina",
+      "headline": "Receita Federal abre inscrições para concurso com salários de até R$ 22,9 mil",
+      "sources": [
+        "Portal Clube News"
+      ]
+    }
+  ]
+}
