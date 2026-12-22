@@ -1,0 +1,107 @@
+{
+  "guid": "teresina-daily-2026-12-22",
+  "published_at": "2026-12-22T07:00:44.173005-03:00",
+  "episode_title": "Teresina Daily Pulse – 22 de dezembro de 2026",
+  "mp3_filename": "teresina-daily-2026-12-22.mp3",
+  "file_size_bytes": 1448496,
+  "audio_script": "Bom dia, Teresina! Hoje é terça-feira, 22 de dezembro de 2026, e você está sintonizado no Teresina Daily Pulse. Vamos ao resumo das principais notícias que marcaram a nossa região. Primeiro, na política local, o vice‑prefeito de São Lourenço do Piauí, Dr. Mikael Cruz, foi preso preventivamente na manhã de ontem, suspeito de agredir a companheira. A prisão foi feita pela Polícia Civil, por meio da Delegacia de São João do Piauí, após determinação judicial. Ainda não há declarações da defesa. Passando para a segurança, ontem também ocorreu um trágico incidente em Timon, no Maranhão. Uma jovem de 16 anos, identificada como Iza, morreu após ser atingida na cabeça por um disparo dentro de uma casa na Avenida São Luís, conhecida como Beira da Linha. A Polícia Civil do Maranhão ainda investiga se o tiro foi disparado pela própria vítima ou por outra pessoa. No âmbito estadual, o governador Rafael Fonteles aparece em primeiro lugar no ranking de aprovação de governadores do país, com 72,6% de aprovação, segundo a AtlasIntel. O Piauí tem a segunda melhor avaliação entre os estados, reforçando a percepção positiva da gestão atual. Em outra frente de segurança, a Polícia Civil revelou a participação de três pastores e de um policial militar no esquema da DF Trader, empresa investigada por fraudes de até 350 milhões de reais. Na segunda‑feira, foram presos o empresário Douglas Fonseca, o pastor Lucas Coutinho e o policial Togarma Tavares, enquanto outros cinco investigados receberam medidas cautelares. Na cidade, a Estação Ferroviária de Teresina recebeu o projeto Café na Estação, que reuniu idosos para um encontro de memória e cultura, em parceria com o Natal Prateado da TV Cidade Verde e o projeto Tempo e Cultura. Entre os participantes, Maria de Lourdes Martins, 91 anos, compartilhou histórias das viagens de trem que marcaram a sua vida. Ainda na zona Sul, um posto de combustível na Avenida Barão de Castelo Branco foi interditado novamente após violação de lacre e indícios de fraude eletrônica. A operação contou com a Polícia Civil do Piauí e órgãos de defesa do consumidor, que constatam que o lacre havia sido violado depois de uma primeira fiscalização há sete dias. Na zona Leste, o suspeito de homicídio de Mário César Castro, conhecido como “Mário D Grau”, foi preso no bairro Árvores Verdes. Identificado pelas iniciais I.O.P.A., o jovem de 22 anos utilizava tornozeleira eletrônica e tentou fugir, mas foi capturado pelas equipes policiais. O crime ocorreu no dia 14 de dezembro, no bairro Santa Bárbara. O Natal Prateado segue mobilizando a comunidade: doações de alimentos, leite e fraldas geriátricas estão sendo recebidas nas lojas Jelta Fiat de Teresina, Picos e Parnaíba, beneficiando instituições como o Abrigo São Lucas, a Casa de São José e o Lar das Flores de Maria. No comércio, o G1 Piauí divulgou a lista de horários de funcionamento para a véspera e o dia de Natal. O Centro de Teresina e o Riverside Shopping terão funcionamento reduzido, com fechamento às 20h no shopping na quinta‑feira, 24 de dezembro. Em Altos, uma mulher identificada pelas iniciais A.M.D.F.S. foi presa ao tentar entrar com drogas na Cadeia Pública, impedindo que os entorpecentes chegassem ao filho, que cumpre pena por tráfico. No Anel Viário de São João do Piauí, o suspeito J.S.S. foi preso preventivamente por supostamente provocar o acidente que matou sua companheira, Ângela Barbosa da Cruz, na última quinta‑feira. Por fim, na zona Sul, o flanelinha Evando de Oliveira Araújo, condenado a mais de 21 anos por estupro e tentativa de homicídio de uma idosa em 2009, foi localizado enquanto trabalhava próximo ao Hospital Marechal Castelo Branco e novamente preso. Essas foram as principais notícias de hoje. Fique ligado, continue conosco e tenha um excelente dia.",
+  "segments": [
+    {
+      "category": "Política",
+      "location": "São Lourenço do Piauí",
+      "headline": "Vice‑prefeito de São Lourenço do Piauí é preso preventivamente por suspeita de violência doméstica",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Timon (MA)",
+      "headline": "Adolescente de 16 anos morre após disparo na Avenida São Luís, Timon",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Estado do Piauí",
+      "headline": "Governador Rafael Fonteles lidera ranking de aprovação de governadores no Brasil",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "São João do Piauí",
+      "headline": "Operação aponta participação de pastores e policial em esquema da DF Trader",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Estação Ferroviária de Teresina",
+      "headline": "Projeto Café na Estação reúne idosos para memória e cultura",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Avenida Barão de Castelo Branco, zona Sul de Teresina",
+      "headline": "Posto de combustível é interditado por violação de lacre e fraude",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Bairro Árvores Verdes, zona Leste de Teresina",
+      "headline": "Suspeito de homicídio de “Mário D Grau” é preso em Teresina",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Lojas Jelta Fiat em Teresina, Picos e Parnaíba",
+      "headline": "Natal Prateado arrecada alimentos e itens para idosos nas lojas Jelta",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Centro de Teresina, Riverside Shopping",
+      "headline": "Horários de funcionamento do comércio e serviços na véspera e dia de Natal",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Cadeia Pública de Altos",
+      "headline": "Mãe é presa ao tentar entrar com drogas no presídio de Altos",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Anel Viário de São João do Piauí",
+      "headline": "Suspeito de provocar acidente que matou companheira é preso",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Avenida Marechal Castelo Branco, zona Sul de Teresina",
+      "headline": "Flanelinha condenado por estupro e tentativa de homicídio é preso",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
