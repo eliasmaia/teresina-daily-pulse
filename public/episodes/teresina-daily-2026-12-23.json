@@ -1,0 +1,109 @@
+{
+  "guid": "teresina-daily-2026-12-23",
+  "published_at": "2026-12-23T07:00:34.257624-03:00",
+  "episode_title": "Teresina Daily Pulse – 23 de dezembro de 2026",
+  "mp3_filename": "teresina-daily-2026-12-23.mp3",
+  "file_size_bytes": 1552752,
+  "audio_script": "Bom dia, ouvintes do Teresina Daily Pulse. Hoje é quarta-feira, 23 de dezembro de 2026, e eu sou seu apresentador trazendo as principais notícias do nosso estado. Começamos com a saída temporária de Natal. Nesta terça-feira, 462 internos do regime semiaberto da Colônia Agrícola Major César foram liberados para passar o feriado com a família. O benefício, concedido caso a caso pelo Judiciário, tem retorno previsto para a próxima segunda-feira e a taxa de retorno está em torno de 99 por cento. \nEm outra frente, o aumento do salário mínimo para R$ 1.743, a partir de janeiro de 2027, deve gerar um impacto de R$ 153,7 milhões nos cofres das prefeituras do Piauí, segundo levantamento da Confederação Nacional de Municípios. O reajuste de 7,43% afetará principalmente os 63 mil servidores ativos e também os inativos e pensionistas dos regimes próprios de previdência. \nPassando para a saúde, a pesquisa nacional do IBGE revelou que uma em cada dez mulheres piauienses, entre 15 e 49 anos, sofreu algum tipo de violência – psicológica, física ou sexual – praticada pelo marido ou companheiro. São cerca de 63 mil mulheres, e a proporção de 10,5% coloca o Piauí na 17ª posição entre os estados brasileiros. \nNo âmbito político, o governador Rafael Fonteles, em live nesta terça, reforçou o compromisso com o ajuste fiscal e a conclusão das obras em andamento para 2027. Ao lado do vice‑governador Washington Bandeira, ele destacou a importância do planejamento plurianual e participativo para o desenvolvimento do estado. \nEm notícias de segurança, a Polícia Militar do Maranhão deteve cinco pessoas, entre elas dois menores, no bairro Cidade Nova, em Timon, por suspeita de planejar ataques contra uma facção criminosa rival. A ação ocorreu após disparos serem ouvidos na via pública e a guarnição conseguiu interceptar os suspeitos. \nNo esporte, o Atlético Piauiense anunciou a nova comissão técnica do futebol feminino, com a treinadora Juliana Mojeszcyk e a executiva Maria Benites. O clube já definiu parte do elenco que disputará pela primeira vez o Campeonato Brasileiro Feminino Série A1 e a Copa do Brasil, mantendo atletas que ajudaram a conquistar o acesso nacional e o título estadual. \nA Prefeitura de Teresina decretou ponto facultativo nos dias 24 e 31 de dezembro, permitindo aos servidores municipais dois feriadões prolongados em razão das celebrações de Natal e Ano Novo. O expediente normal volta na segunda‑feira, 28 de dezembro, e novamente em 4 de janeiro de 2027. \nEm nível federal, o Governo Federal nomeou dez profissionais aprovados em concursos para atuar no Ibama e no Ministério da Saúde no Piauí. Entre os nomes divulgados estão Beatriz de Sousa Moura e Alan de Souza Araújo, analistas administrativos do Ibama, e Ana Carolina da Costa Bra, analista ambiental. \nO comércio de Teresina também tem mudanças de horário. Na véspera de Natal, o Centro da cidade segue aberto normalmente, mas o Riverside Shopping encerra suas atividades uma hora mais cedo, às 20h, conforme orientação do Sindilojas. \nNa zona sul da capital, uma colisão entre duas motocicletas na BR-316 deixou uma pessoa ferida e provocou congestionamento. A Polícia Rodoviária Federal e o SAMU atenderam a ocorrência, mas ainda não há informações sobre as causas do acidente. \nEm Inhuma, a Polícia Civil e a Polícia Militar apreenderam 11 câmeras de videomonitoramento instaladas irregularmente em postes de iluminação pública. As imagens eram usadas para monitorar a atuação das forças de segurança, conforme denúncia da comunidade. \nPor fim, no Sul do Piauí, em Simões, o suspeito Elias de Jesus Nonato foi preso após ser acusado de morder e arrancar parte do polegar do companheiro da ex‑esposa, em agressão que ocorreu em um mercado no dia 12 de dezembro. A vítima precisou amputar parte do dedo. \nEssas foram as principais notícias de hoje. Fique ligado, acompanhe nossas redes e tenha um ótimo dia. Até a próxima edição do Teresina Daily Pulse.",
+  "segments": [
+    {
+      "category": "Segurança",
+      "location": "Colônia Agrícola Major César, Piauí",
+      "headline": "462 presos recebem saída temporária de Natal",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Piauí",
+      "headline": "Aumento do salário mínimo deve custar R$ 153,7 milhões às prefeituras do Piauí",
+      "sources": [
+        "Cidade Verde",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Piauí",
+      "headline": "IBGE aponta que 1 em cada 10 mulheres piauienses sofreu violência do parceiro",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Teresina",
+      "headline": "Governador Rafael Fonteles reforça ajuste fiscal e conclusão de obras para 2027",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Bairro Cidade Nova, Timon (MA)",
+      "headline": "Polícia Militar detém cinco suspeitos de planejar ataques em Timon",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Esporte",
+      "location": "Teresina",
+      "headline": "Atlético-PI apresenta nova comissão técnica e elenco para o Campeonato Brasileiro Feminino 2027",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Prefeitura de Teresina decreta ponto facultativo em Natal e Ano Novo",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Piauí",
+      "headline": "Governo federal nomeia dez aprovados em concursos para Ibama e Ministério da Saúde no Piauí",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Centro de Teresina",
+      "headline": "Comércio de Teresina altera horário nas vésperas de Natal",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "BR-316, Zona Sul de Teresina",
+      "headline": "Colisão entre motos deixa ferido e causa congestionamento na BR-316",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Inhuma, Piauí",
+      "headline": "Polícia apreende 11 câmeras instaladas irregularmente em postes de Inhuma",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Simões, Sul do Piauí",
+      "headline": "Suspeito é preso por morder e arrancar parte do dedo de companheiro da ex",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
