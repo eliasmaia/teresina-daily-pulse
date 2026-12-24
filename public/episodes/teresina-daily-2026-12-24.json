@@ -1,0 +1,108 @@
+{
+  "guid": "teresina-daily-2026-12-24",
+  "published_at": "2026-12-24T07:00:43.316281-03:00",
+  "episode_title": "Teresina Daily Pulse: Quinta-feira, 24 de dezembro de 2026",
+  "mp3_filename": "teresina-daily-2026-12-24.mp3",
+  "file_size_bytes": 1058832,
+  "audio_script": "Ola voce que nos acompanha no Teresina Daily Pulse nesta quinta-feira, vinte e quatro de dezembro de dois mil e vinte e seis. Vamos aos principais destaques da capital e do estado. Começamos com a área de segurança publica. Dois homens, identificados como Iago Pereira dos Santos e Vagner Junior Rodrigues dos Santos, morreram em uma troca de tiros com equipes da Policia Militar do Piaui no municipio de Porto. A acao integrou uma operacao conjunta com a Policia Militar do Maranhao contra o trafico de drogas. Ainda sobre seguranca em Teresina, a Delegacia de Protecao a Crianca e ao Adolescente concluiu o inquerito que investigou o caso de uma menina de oito anos encontrada sozinha na zona Sul, com os pais indiciados por maus-tratos, abandono de incapaz e estupro de vulneravel. Tambem na capital, o Tribunal de Justica do Piaui negou o pedido de liberdade do sargento da Policia Militar Togarma Tavares da Cruz, preso durante uma operacao da Secretaria de Seguranca Publica que investiga um esquema de fraude financeira. A Justica tambem recebeu denuncia contra tres acusados pela morte de Joao Evangelista Santana Silva, em um crime ocorrido em marco de dois mil e vinte e tres no povoado Soinho, zona rural de Teresina. Ja na BR trezentos e dezesseis, em Monsenhor Gil, dois motociclistas ficaram gravemente feridos apos uma colisao frontal entre duas motos. Mudando para a gestao estadual, a Secretaria de Seguranca Publica divulgou novos nomes para cargos de superintendencias e orgaos vinculados com inicio de gestao programado para o proximo ano. Na economia e servicos, a Secretaria de Estado da Fazenda informou que o pagamento de cerca de dois mil servidores da Secretaria de Estado da Educacao, que havia sido estornado pelo sistema bancario, foi reprocessado junto ao Banco do Brasil com previsao de credito aos trabalhadores ainda ontem. E com a chegada do Natal, o Governo do Piaui e a Prefeitura de Teresina decretaram ponto facultativo nesta quinta-feira, data em que o comercio funciona normalmente antes do fechamento total na sexta-feira de feriado. Os orgaos essenciais continuam operando normalmente. Alem disso, a Policia Rodoviaria Federal ja iniciou a Operacao Natal nas rodovias federais, reforcando a fiscalizacao e orientando motoristas sobre cuidados no transito ate o proximo dia vinte e sete. Na politica nacional, o ministro piauiense Wellington Dias parabenizou Gleisi Hoffmann pela indicacao ao Ministerio do Desenvolvimento Social feita pelo presidente Lula. Na saude, o ministro Alexandre Padilha anunciou a expectativa de incorporar ao SUS, no primeiro semestre de dois mil e vinte e sete, um remedio de alto custo para tratamento de cinco tipos de cancer. Por fim, na regiao sul do estado, o jovem Alexandre Maia, de vinte e dois anos, natural de Bom Jesus, retornou ao Piaui depois de atuar no exercito da Ucrania durante o conflito contra a Russia. O Teresina Daily Pulse de hoje encerra aqui. Tenham todos um otimo dia e boas festas.",
+  "segments": [
+    {
+      "category": "Segurança",
+      "location": "Porto",
+      "headline": "Suspeitos de integrar facção morrem em confronto com a PM na divisa",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Véspera e feriado de Natal alteram funcionamento de serviços em Teresina",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Teresina",
+      "headline": "Sefaz reprocessa salários de servidores da Seduc após estorno bancário",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina",
+      "headline": "Acusados de invadir casa e executar homem no povoado Soinho viram réus",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Teresina",
+      "headline": "Secretaria de Segurança Pública anuncia nomes para cargos da gestão",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Teresina",
+      "headline": "Wellington Dias parabeniza Gleisi Hoffmann por indicação ao MDS",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "PRF inicia Operação Natal e intensifica fiscalização nas rodovias",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Teresina",
+      "headline": "Ministério da Saúde prevê chegada de remédio de alto custo para câncer ao SUS",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Geral",
+      "location": "Bom Jesus",
+      "headline": "Piauiense que lutou na guerra da Ucrânia retorna para casa",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina",
+      "headline": "Pais de menina de 8 anos resgatada na Zona Sul são indiciados",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina",
+      "headline": "Justiça nega soltura de policial militar preso em operação contra fraude financeira",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Monsenhor Gil",
+      "headline": "Colisão frontal deixa dois motociclistas gravemente feridos na BR-316",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
