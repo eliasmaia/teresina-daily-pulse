@@ -1,0 +1,106 @@
+{
+  "guid": "teresina-daily-2026-12-25",
+  "published_at": "2026-12-25T07:00:50.919813-03:00",
+  "episode_title": "Teresina Daily Pulse – Natal, calor e novidades na cidade",
+  "mp3_filename": "teresina-daily-2026-12-25.mp3",
+  "file_size_bytes": 1567584,
+  "audio_script": "Bom dia, Teresina! Hoje é sexta-feira, 25 de dezembro de 2026, e o Teresina Daily Pulse traz as principais notícias para você começar o Natal bem informado. Primeiro, a campanha Natal Prateado da TV Cidade Verde está celebrando a criatividade dos nossos idosos. Maria do Carmo, Julieta Vilas Boas Orengo, Marcelo Souza e Leilane Peixoto mostraram que a vida depois dos 60 ainda tem muito a oferecer, entre partituras, passos de dança e abraços de Papai Noel. Essas histórias reforçam a importância da população idosa no Piauí. Ontem, a forte chuva acompanhada de ventos provocou falta de energia na zona Norte da capital. Bairros como Buenos Aires, Mocambinho e áreas da Grande Santa Maria da Codipi ficaram sem luz por várias horas. A Equatorial informou que a normalização estava prevista para quase 23 horas, mas ainda assim a interrupção incomodou quem preparava a ceia natalina. Falando em segurança, o Corpo de Bombeiros Militar do Piauí lançou um alerta para quem vai curtir as férias nas praias, rios e balneários do litoral. A recomendação é manter as crianças ao alcance do braço, escolher locais com guarda-vidas e evitar álcool antes de entrar na água. A coronel Najra Nunes reforçou que a responsabilidade do adulto é estar presente o tempo todo. No cenário político, o senador eleito Júlio César, do PSD, comentou a possibilidade de o governador Rafael Fonteles assumir o Ministério da Educação. O parlamentar destacou que o governador tem experiência que pode ser levada ao nível nacional, mas ainda aguarda confirmação oficial. Em Teresina, a tecnologia também tem seu espaço. Davi Lucas usou inteligência artificial para transformar seu avô, José de Sousa Lima, em um boneco digital que reproduz expressões e situações do cotidiano. Os vídeos já fazem sucesso nas redes sociais e mostram o afeto entre gerações. Mudando para o Maranhão, duas mulheres foram mortas a tiros no bairro Vila do Bec, em Timon, entre a noite de quarta e a madrugada de quinta. Uma das vítimas, Aline Maiara da Silva, de 33 anos, não resistiu aos ferimentos. A Polícia Militar segue investigando o caso. O clima também tem notícia importante: o Natal deste ano deve ser marcado por calor intenso, com temperaturas até sete graus acima da média, segundo o Climatempo. A umidade será baixa e a chance de chuva, embora presente, será breve, conforme o climatologista da Semarh, Pedro Aderaldo. No âmbito da educação, o governador Rafael Fonteles antecipou o pagamento dos salários 14º, 15º, 16º e 17º aos profissionais da rede estadual. Mais de 40 mil professores já receberam o 14º salário, e milhares foram contemplados com as demais premiações por atingirem metas de desempenho nas escolas. Para quem está planejando a véspera de Natal, o G1 Piauí divulgou os horários de funcionamento do comércio e das missas na cidade. O Centro de Teresina segue aberto, e as celebrações católicas já têm seus horários publicados, facilitando a organização das famílias. Na mesma noite, municípios como Jardim do Mulato e Floriano registraram fortes chuvas e tempestades de poeira, conhecidas como haboob, levantadas por ventos intensos. O diretor de Prevenção e Mitigação da Defesa Civil do Piauí, Werton Costa, explicou o fenômeno e orientou a população a evitar áreas afetadas. Também ontem, fortes ventos derrubaram placas de metal contra a rede elétrica e provocaram rupturas de canos, deixando bairros da zona Norte, Leste, Sudeste, além dos conjuntos Deus Quer e Bom Princípio, sem água e energia. A concessionária Águas de Teresina estima normalização até a meia-noite, enquanto a Equatorial trabalha na restauração do fornecimento elétrico. Por fim, a manhã de quinta-feira trouxe um ataque hacker ao Portal da Transparência da Câmara Municipal de Teresina. Mensagens provocativas apareceram na página, mas a assessoria garantiu que não houve vazamento de dados e que o portal está temporariamente fora do ar para correções. Essas foram as principais notícias de hoje. Desejamos a todos um Natal tranquilo e seguro. Até a próxima edição do Teresina Daily Pulse.",
+  "segments": [
+    {
+      "category": "Cultura",
+      "location": "Teresina",
+      "headline": "Idosos protagonizam campanha Natal Prateado da TV Cidade Verde",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Infraestrutura",
+      "location": "Zona Norte de Teresina (bairros Buenos Aires, Mocambinho e Grande Santa Maria da Codipi)",
+      "headline": "Chuva e ventos causam apagão na zona Norte de Teresina",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Litoral piauiense",
+      "headline": "Corpo de Bombeiros alerta sobre segurança em praias e piscinas",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Brasília e Piauí",
+      "headline": "Senador Júlio César vê governador Rafael Fonteles apto ao Ministério da Educação",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Tecnologia",
+      "location": "Teresina",
+      "headline": "Netos criam avatar de IA do avô José de Sousa Lima",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Timon, Maranhão (bairro Vila do Bec)",
+      "headline": "Duas mulheres são assassinadas a tiros no bairro Vila do Bec, em Timon",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Clima",
+      "location": "Piauí",
+      "headline": "Natal 2026 será quente, com temperaturas até 7°C acima da média",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Piauí",
+      "headline": "Governo do Piauí antecipa 14º a 17º salários de professores",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Centro de Teresina",
+      "headline": "Comércio e missas de Natal têm horários especiais em Teresina",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Clima",
+      "location": "Jardim do Mulato e Floriano (municipios do Piauí)",
+      "headline": "Tempestades de poeira e chuvas fortes atingem municípios do Piauí",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Infraestrutura",
+      "location": "Zonas Norte, Leste, Sudeste e conjuntos Deus Quer e Bom Princípio, Teresina",
+      "headline": "Ventos derrubam redes, deixando bairros de Teresina sem água e energia",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina",
+      "headline": "Portal da Transparência da Câmara Municipal de Teresina sofre ataque hacker",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
