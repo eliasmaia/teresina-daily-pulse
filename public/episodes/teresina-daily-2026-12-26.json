@@ -1,0 +1,109 @@
+{
+  "guid": "teresina-daily-2026-12-26",
+  "published_at": "2026-12-26T07:00:44.729531-03:00",
+  "episode_title": "Teresina Daily Pulse – 26 de dezembro de 2026",
+  "mp3_filename": "teresina-daily-2026-12-26.mp3",
+  "file_size_bytes": 1518912,
+  "audio_script": "Bom dia, ouvintes do Teresina Daily Pulse, aqui quem fala é seu apresentador da Rádio Cidade Verde. Hoje é sábado, 26 de dezembro de 2026, e vamos ao resumo da nossa capital e do estado. Primeiro, na zona Sul, no bairro Lourival Parente, um motorista de aplicativo foi abordado por dois homens armados por volta das 11h10 da sexta-feira. Eles entraram no carro, fizeram perguntas sobre joias, apontaram arma e levaram o veículo. A vítima conseguiu descer antes que os suspeitos fugissem. As autoridades já investigam o caso. Na sequência, o Inmet divulgou alerta amarelo de tempestade para Teresina e mais 54 cidades do Piauí. O aviso, válido até quase meia‑noite, indica chuvas intensas de até 30 milímetros por hora, ventos de 40 a 60 km/h e possibilidade de granizo. Apesar do risco, o instituto aponta baixo potencial de apagões ou danos graves. No âmbito nacional, o presidente do Supremo Tribunal Federal, ministro Edson Fachin, informou que está analisando a sugestão da Procuradoria‑Geral da República para retomar a relatoria do caso Master. A decisão ainda depende de avaliação jurídica e institucional. Voltando à capital, na zona Leste, um carro capotou após colisão no cruzamento das avenidas Ininga e Dom Severino, atingindo um poste de energia. Os ocupantes sofreram ferimentos leves e foram atendidos pelo SAMU e pelos bombeiros. O Batalhão de Policiamento de Trânsito chegou ao local para registrar a ocorrência. Ainda na região norte, na rodovia PI‑112, em Tabuleiro Grande, Joca Marques, um veículo saiu da pista e despencou de uma ponte. O SAMU de Luzilândia socorreu os quatro passageiros e os encaminhou ao Hospital Estadual Gerson Castelo Branco. As causas do acidente continuam sendo apuradas. Em notícias de saúde, a psicóloga Wellina Gondim Nolleto, de 45 anos, faleceu na noite de quinta‑feira, vítima de câncer. Seu marido, o empresário Alexandre Nolleto, divulgou a triste notícia nas redes e informou que o velório será hoje, às 9h30, no Cemitério Recanto da Saudade, com sepultamento às 16h30. No campo de oportunidades, o SimPIAUÍ 2027 abriu inscrições para concursos em 30 municípios do estado, oferecendo 3.805 vagas, entre imediatas e cadastro de reserva, para níveis que vão do fundamental ao superior. Os editais foram preparados pela COPESE da UFPI e contemplam 844 cargos. Atenção também aos investidores: o advogado Fernando Amaral alertou sobre golpes que se passam por representantes da DF Trader, oferecendo acordos falsos para devolução de valores. Ele recomenda cautela e desconfiança de contatos que pedem pagamentos adiantados. Sobre o Natal, o comércio do Centro de Teresina funcionará em horários especiais na véspera e no dia 25, conforme orientação do Sindilojas. Bancos, shoppings e supermercados seguem calendário próprio, facilitando as compras de última hora. A solidariedade também marcou a data: 24 turmas de jovens de empresas da capital e cidades vizinhas organizaram uma gincana de Natal que arrecadou mais de 1,3 tonelada de alimentos e 1.400 fraldas geriátricas para famílias em vulnerabilidade. O evento foi coordenado pelos instrutores Douglas Santos, Lorrana Dias e Lara Medina. Na segurança pública, a Polícia Militar de Matias Olímpio apreendeu 955 invólucros de crack, que foram dispostos em forma de árvore de Natal durante a divulgação da ação, além de 133 gramas de maconha, uma pistola e munições. Dois suspeitos foram presos. Por fim, as cenouras que estavam em um caminhão apreendido com 3,5 toneladas de skank foram doadas a instituições de Floriano, como centros de diagnóstico, CAPS, reabilitação e lar de idosos, graças à articulação entre a PRF, a Polícia Civil e a prefeitura local. Esse foi o Teresina Daily Pulse de hoje. Fique ligado, cuide da sua segurança e tenha um ótimo sábado.",
+  "segments": [
+    {
+      "category": "Segurança",
+      "location": "Lourival Parente, zona Sul de Teresina",
+      "headline": "Motorista de app tem carro roubado em Lourival Parente",
+      "sources": [
+        "Cidade Verde",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina e 54 municípios do Piauí",
+      "headline": "Inmet emite alerta amarelo de tempestade para Teresina e 54 cidades",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Supremo Tribunal Federal, Brasília",
+      "headline": "Fachin avalia sugestão da PGR sobre relatoria do caso Master",
+      "sources": [
+        "Cidade Verde",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Avenidas Ininga e Dom Severino, zona Leste de Teresina",
+      "headline": "Carro capota e atinge poste após colisão na zona Leste",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Tabuleiro Grande, zona rural de Joca Marques, Norte do Piauí",
+      "headline": "Carro cai de ponte na PI-112 em Joca Marques",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Cemitério Recanto da Saudade, Teresina",
+      "headline": "Psicóloga Wellina Gondim Nolleto morre aos 45 anos",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "30 municípios do Piauí",
+      "headline": "SimPIAUÍ anuncia 3,8 mil vagas em concursos para 30 municípios",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Brasil (DF Trader)",
+      "headline": "Advogado alerta sobre golpe envolvendo falsas propostas da DF Trader",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Centro de Teresina",
+      "headline": "Comércio de Teresina funciona em horários especiais na véspera e dia de Natal",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina e municípios vizinhos",
+      "headline": "Jovens arrecadam mais de 1,3 tonelada de alimentos e 1.400 fraldas em gincana de Natal",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Matias Olímpio, Norte do Piauí",
+      "headline": "Polícia monta árvore de Natal com invólucros de crack apreendidos",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Floriano, Sul do Piauí",
+      "headline": "Cenouras de caminhão apreendido são doadas a instituições de Floriano",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
