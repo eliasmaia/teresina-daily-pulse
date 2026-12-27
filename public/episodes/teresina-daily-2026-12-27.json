@@ -1,0 +1,109 @@
+{
+  "guid": "teresina-daily-2026-12-27",
+  "published_at": "2026-12-27T07:00:37.950144-03:00",
+  "episode_title": "Teresina Daily Pulse – Domingo, 27 de dezembro de 2026",
+  "mp3_filename": "teresina-daily-2026-12-27.mp3",
+  "file_size_bytes": 1483488,
+  "audio_script": "Bom dia, Teresina! Hoje é domingo, 27 de dezembro de 2026, e eu sou seu anfitrião do Teresina Daily Pulse. Vamos ao resumo das principais notícias que marcaram a nossa região e o país. \n\nComeçando com a política estadual, o governador Rafael Fonteles, do PT, apresentou o balanço de ações do governo na live \"Papo com o Gov\" realizada no sábado, ao lado do vice‑governador Washington Bandeira. Entre as novidades, ele anunciou a convocação de mais de dois mil aprovados em concursos nas áreas de Saúde e Educação, reforçando o compromisso com a ampliação dos serviços públicos. \n\nEm nível nacional, o presidente Luiz Inácio Lula da Silva informou que deixará para o Ano Novo a divulgação dos próximos nomes dos ministros de 2027, durante transmissão ao vivo no YouTube. Ele também destacou a criação do Ministério dos Direitos e Proteção à Pessoa Idosa, que será comandado pela deputada Benedita da Silva. \n\nAinda no cenário federal, a governadora do Rio Grande do Norte, Fátima Bezerra, foi indicada para assumir o Ministério das Mulheres no próximo mandato, com início previsto para janeiro de 2027. \n\nNa esfera econômica, a secretária de Relações Sociais, Núbia Lopes, confirmou que o reajuste salarial de 5,6% concedido em abril de 2026 será tema de negociação no início do próximo ano, juntamente com a abertura de novos concursos públicos. O estado conta com mais de 80 mil servidores efetivos, inativos e pensionistas. \n\nPassando para a segurança pública, na noite de sexta‑feira, um homem tomou a direção de uma viatura da Polícia Militar na Avenida Prefeito Hugo Bastos, no bairro Vale Quem Tem, zona Leste de Teresina, e provocou o capotamento do veículo. Ele foi preso em flagrante na manhã de sábado na região do Vale do Gavião. A PM‑PI informou que será instaurado procedimento administrativo para apurar o caso. \n\nEm Amarante, no sul do Piauí, o músico Francisco Emerson Nunes da Silva, de 28 anos, foi encontrado morto em uma ribanceira da Ladeira do Castelo. Ele era tecladista da banda do cantor Gleyson Sanfoneiro e irmão do artista. A polícia ainda investiga as circunstâncias da morte. \n\nOutro incidente sem vítimas ocorreu na noite de quinta‑feira, quando um carro funerário que transportava um corpo capotou várias vezes em curva de um açude na localidade de Junco, entre Caridade do Piauí e Simões. O motorista e três familiares que estavam no veículo não sofreram ferimentos. \n\nEm Timon, no Maranhão, o ataque a tiros na Vila do BEC deixou duas vítimas. João Pereira da Silva Filho faleceu na madrugada de sábado no Hospital de Urgência de Teresina, sendo a segunda morte decorrente do tiroteio que também vitimou Lucineide da Silva e Aline Maiara da Silva. A Polícia Militar segue investigando o caso. \n\nNo campo da saúde, a psicóloga Wellina Gondim de Oliveira Nolleto, com mais de duas décadas de carreira, morreu aos 45 anos. O Conselho Regional de Psicologia da 21ª Região lamentou a perda e destacou sua contribuição ao setor. \n\nO Instituto Nacional de Meteorologia emitiu alerta amarelo de tempestade para mais de duzentas cidades do Piauí, com previsão de chuvas intensas, ventos fortes e possibilidade de granizo até as 23h59 de hoje. O estado também segue sob avisos de baixa umidade e onda de calor. \n\nNa cultura, a Rede Clube exibiu neste sábado a Retrospectiva 2026, programa que revisitou crimes, desastres naturais e fenômenos climáticos que marcaram o ano, incluindo a tentativa de sequestro de recém‑nascida na Nova Maternidade Dona Evangelina Rosa, em Teresina, e recordes de temperatura em Oeiras. \n\nPor fim, a Prefeitura de Porto Belo, em Santa Catarina, divulgou os nomes de sete vítimas do incêndio que destruiu a Casa de Repouso Lírios do Campo, totalizando 14 óbitos. \n\nEssas foram as principais notícias de hoje. Fique ligado, cuide da sua segurança e tenha um excelente domingo. Até a próxima edição do Teresina Daily Pulse.",
+  "segments": [
+    {
+      "category": "Política",
+      "location": "Piauí",
+      "headline": "Governador Rafael Fonteles convoca mais de 2 mil aprovados em concursos da Saúde e Educação",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Brasil",
+      "headline": "Presidente Lula diz que anunciará novos ministros apenas no Ano Novo",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Rio Grande do Norte",
+      "headline": "Governadora do RN Fátima Bezerra será ministra das Mulheres no governo de 2027",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Piauí",
+      "headline": "Secretária Núbia Lopes anuncia negociação de reajuste salarial e novos concursos para 2027",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Vale Quem Tem, zona Leste de Teresina",
+      "headline": "Homem assume viatura da PM e provoca capotamento na Avenida Prefeito Hugo Bastos",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Amarante, Sul do Piauí",
+      "headline": "Músico Francisco Emerson Nunes da Silva é encontrado morto em ribanceira de Amarante",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Junco, entre Caridade do Piauí e Simões, Sul do Piauí",
+      "headline": "Carro funerário capota várias vezes em curva de açude no Piauí, sem feridos",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Vila do BEC, Timon, Maranhão",
+      "headline": "Segunda vítima de tiroteio na Vila do BEC morre em Teresina",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Piauí",
+      "headline": "Psicóloga Wellina Gondim, com 20 anos de carreira, morre aos 45 anos",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Piauí",
+      "headline": "Inmet emite alerta amarelo de tempestade para mais de 200 municípios do Piauí",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Piauí",
+      "headline": "Rede Clube exibe retrospectiva 2026 com crimes, clima e eventos marcantes",
+      "sources": [
+        "G1 Piauí",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Porto Belo, Santa Catarina",
+      "headline": "Prefeitura de Porto Belo divulga nomes das vítimas do incêndio em lar de idosos",
+      "sources": [
+        "Cidade Verde"
+      ]
+    }
+  ]
+}
