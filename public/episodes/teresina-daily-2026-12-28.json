@@ -1,0 +1,109 @@
+{
+  "guid": "teresina-daily-2026-12-28",
+  "published_at": "2026-12-28T07:00:49.728956-03:00",
+  "episode_title": "Teresina Daily Pulse – Segunda, 28 de dezembro de 2026",
+  "mp3_filename": "teresina-daily-2026-12-28.mp3",
+  "file_size_bytes": 1604160,
+  "audio_script": "Bom dia, Teresina! Hoje é segunda‑feira, 28 de dezembro de 2026, e eu sou seu anfitrião no Teresina Daily Pulse. Vamos ao resumo do que aconteceu nos últimos dias.\n\nComeçando com a segurança nas estradas, uma tragédia marcou o domingo passado em Castelo do Piauí. Ana Lídia Ferreira Fernandes, de 25 anos, morreu ao cair da garupa de uma motocicleta na curva da Rua Quintino Bocaiúva. O acidente ocorreu por volta das 5h30, quando a passageira puxou o braço da condutora, que acelerou e perdeu o controle. O SAMU atendeu, mas não foi suficiente para salvar a jovem.\n\nNo mesmo fim de semana, autoridades encontraram dois corpos em avançado estado de decomposição enterrados em uma cova rasa na mata de Monte Alegre do Piauí. A descoberta veio após denúncia anônima e mobilizou a Polícia Militar, a Polícia Civil e o Corpo de Bombeiros, que também localizaram roupas queimadas no local.\n\nEm Valença do Piauí, outro caso grave de trânsito foi registrado na noite de sábado. Antonio Francisco Ferreira, conhecido como “Piloto”, foi atropelado e arrastado por um carro na Avenida Joaquim Manoel. O motorista fugiu do local. O SAMU e o Corpo de Bombeiros prestaram socorro, mas a vítima não resistiu.\n\nPassando para a violência contra a mulher, o Sistema Nacional de Informações de Segurança Pública mostrou que o número de feminicídios no estado caiu 50% entre janeiro e novembro de 2026. Foram 17 vítimas, contra 34 no mesmo período de 2025. Apesar da queda, especialistas alertam que o perfil das vítimas ainda exige atenção redobrada.\n\nO Instituto Nacional de Meteorologia emitiu dois alertas importantes para o Piauí. Um de baixa umidade do ar cobre 191 municípios, com índices entre 20% e 30%, e outro de onda de calor atinge 11 cidades do extremo sul. Os avisos permanecem até terça‑feira e trazem risco à saúde de crianças, idosos e pessoas com problemas respiratórios.\n\nEm Buriti dos Montes, a top model piauiense Lais Ribeiro compartilhou nas redes sociais imagens do Cânion do Rio Poti, descrevendo o local como um oásis no meio da caatinga. Ela destacou as paredes de até 60 metros de altura, as pinturas rupestres e a beleza natural do cenário.\n\nA capital também registrou forte precipitação na madrugada de domingo. A estação Ilhotas, do Cemaden, mediu cerca de 33,8 milímetros de chuva em apenas uma hora. No interior, Baixa Grande do Ribeiro chegou a 31,2 milímetros, e municípios do Norte como Matias Olímpio, Esperantina e Luzilândia relataram granizo.\n\nNo campo econômico, o artesanato do Piauí movimentou quase R$ 700 mil em vendas e encomendas durante cinco feiras nacionais realizadas em 2026, graças ao apoio da Secretaria de Estado da Cultura e da Superintendência de Desenvolvimento do Artesanato Piauiense. A Casa do Artesão Design, em Teresina, também tem sido destaque.\n\nPara quem pensa no réveillon, o Sindilojas informou que o comércio, bancos, shoppings e o transporte público de Teresina funcionarão normalmente na véspera de Ano Novo, 31 de dezembro, e no dia 1º de janeiro, feriado da Confraternização Universal.\n\nOutro acidente de moto aconteceu na madrugada de domingo entre Barro Duro e Olho d’Água do Piauí. Cícero Henrique Alves Lopes, de 18 anos, morreu no local, enquanto Natiel Rodrigues de Sousa, também de 18 anos, ficou ferido e foi encaminhado ao Hospital de Barro Duro.\n\nA forte chuva também provocou quedas de energia em vários bairros de Teresina. A Equatorial Energia informou que o temporal danificou a rede elétrica e que as equipes de reparo foram reforçadas, mas a normalização pode levar mais tempo que o habitual.\n\nPor fim, a tempestade trouxe 19 descargas elétricas em apenas 14 minutos, registradas entre 2h30 e 2h44, segundo a plataforma BrazilGrid. As raios foram detectados próximo a uma subestação de transmissão de energia, reforçando a necessidade de cautela durante eventos climáticos intensos.\n\nEssas foram as principais notícias de hoje. Fique ligado, cuide da sua segurança e da sua saúde. Eu sou [seu nome] e este foi o Teresina Daily Pulse. Até a próxima.",
+  "segments": [
+    {
+      "category": "Segurança",
+      "location": "Castelo do Piauí",
+      "headline": "Mulher morre em acidente de moto em curva em Castelo do Piauí",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Monte Alegre do Piauí",
+      "headline": "Dois corpos em cova rasa são encontrados em Monte Alegre do Piauí",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Valença do Piauí",
+      "headline": "Homem morre atropelado e arrastado em Valença do Piauí",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Piauí",
+      "headline": "Feminicídios caem 50% no Piauí em 2026",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Infraestrutura",
+      "location": "Piauí",
+      "headline": "Inmet alerta baixa umidade e onda de calor para 191 municípios do Piauí",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Buriti dos Montes",
+      "headline": "Top model piauiense Lais Ribeiro destaca Cânion do Rio Poti em Buriti dos Montes",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Teresina registra 33 mm de chuva e granizo atinge municípios do Norte",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Teresina",
+      "headline": "Artesanato do Piauí movimenta quase R$ 700 mil em vendas nas feiras nacionais",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Comércio e serviços de Teresina funcionam normalmente na véspera de Ano Novo",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Barro Duro",
+      "headline": "Jovem de 18 anos morre e outro fica ferido em acidente de moto entre Barro Duro e Olho d'Água do Piauí",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Infraestrutura",
+      "location": "Teresina",
+      "headline": "Moradores de Teresina relatam falta de energia após forte chuva",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Teresina registra 19 raios em 14 minutos durante tempestade",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
