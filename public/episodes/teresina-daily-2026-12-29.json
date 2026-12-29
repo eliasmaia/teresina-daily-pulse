@@ -1,0 +1,107 @@
+{
+  "guid": "teresina-daily-2026-12-29",
+  "published_at": "2026-12-29T07:05:55.251049-03:00",
+  "episode_title": "Teresina Daily Pulse: Terça-feira, 29 de dezembro de 2026",
+  "mp3_filename": "teresina-daily-2026-12-29.mp3",
+  "file_size_bytes": 1412208,
+  "audio_script": "Ola bom dia para voce que acompanha o boletim Teresina Daily Pulse nesta terca feira, 29 de dezembro de 2026. Vamos aos principais fatos que movimentam o nosso estado e o pais nesta manha. Comecamos pela pagina policial. Um homem investigado por um homicidio a tiros em um bar de Taboao da Serra, na regiao metropolitana de Sao Paulo, foi preso em Conceicao do Caninde, municipio localizado a cerca de 460 quilometros de Teresina. Segundo a Policia Militar, o crime ocorreu em 28 de dezembro de 2025, exatamente um ano antes da captura realizada por equipes da Forca Tatica de Simplicis Mendes com apoio do Grupamento da Policia Militar local. Ainda na seguranca publica, mas no litoral do estado, dois adolescentes de 13 e 15 anos se apresentaram a delegacia em Parnaiba acompanhados da mae e de um advogado, admitindo a autoria da morte do padrasto, Jose Maicon Douglas Vieira da Silva, ocorrida no dia de Natal. Segundo a Policia Civil, eles alegaram legitima defesa e foram liberados por nao haver ordem judicial de apreensao em aberto. Ja em Teresina, uma empresaria presa em flagrante teve a prisao preventiva decretada durante audinecia de custodia apos ser investigada pelos crimes de desacato contra policiais militares e abandono de incapaz do proprio filho, de 4 anos. A defesa da empresaria refutou a tipificacao do crime de abandono de incapaz. Em relacao a saude publica, o Piauí contabiliza 42 casos confirmados de Mpox em 2026, de acordo com o painel epidemiologico da Secretaria de Estado da Saude. Teresina concentra o maior quantitativo, com 35 casos confirmados, seguida por Parnaiba, Oeiras, Canto do Buriti e Altos. A Sesapi ainda investiga outras 60 notificacoes suspeitas. Alem disso, Teresina e o estado choram a perda da psicologa Wellina Gondim de Oliveira Nolleto, que faleceu aos 45 anos na vigilia de Natal, apos lutar por sete anos contra um cancer no intestino descoberto quando estava gravida. Na area de infraestrutura e servicos, dois sistemas adutores em construcao nos municipios de Sao Lourenco do Piauí e Capitao Gervasio Oliveira somam mais de 41 milhoes de reais em investimentos para ampliar o acesso a agua no semiarido piauiense. As obras ja ultrapassaram metade da execucao. Em Teresina, os moradores de todos os bairros da zona Sul enfrentaram a suspensao temporaria no abastecimento de agua devido a uma manutencao eletrica realizada pela Aguas de Teresina. Ainda na capital, um relatorio tecnico da Secretaria Municipal de Meio Ambiente apontou que os aguapés cobriram quase 20 hectares de area no trecho do Rio Poti entre a Estacao de Tratamento de Esgoto Leste e as obras da nova ponte da Universidade Federal do Piauí, reduzindo o oxigenio dissolvido na agua. O clima tambem pede atencao. O Instituto Nacional de Meteorologia emitiu um alerta de onda de calor para 11 cidades do Sul do Piauí, com temperaturas que podem ficar cinco graus acima da media, enquanto o restante do estado enfrenta baixa umidade do ar. Nos servicos de final de ano, o Sindicato dos Lojistas do Comercio do Piauí informou que o comercio em Teresina funcionara normalmente nesta quinta-feira, véspera de Ano Novo, com alteracoes previstas para o feriado de Sexta-feira da Confraternizacao Universal. No cenario economico, o Banco Central atualizou o manual do Pix com novas regras para a contratacao de credito e cobrancas hibridas, exigindo mais transparencia das instituicoes financeiras sobre taxas e parcelas. E na politica internacional, o assessor especial da Presidencia da Republica para assuntos internacionais, Celso Amorim, confirmou que o presidente Luiz Inacio Lula da Silva pretende enviar uma carta a Organizacao das Nacoes Unidas para denunciar a ofensiva militar americana contra Cuba e defender o direito internacional. Este foi o boletim Teresina Daily Pulse. Continue acompanhando nossa programacao.",
+  "segments": [
+    {
+      "category": "Segurança",
+      "location": "Conceição do Canindé",
+      "headline": "Suspeito de homicídio em bar de São Paulo é preso no interior do Piauí",
+      "sources": [
+        "Cidade Verde",
+        "Portal Clube News"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Teresina",
+      "headline": "Piauí registra 42 casos confirmados de Mpox em 2026 com maioria em Teresina",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Infraestrutura",
+      "location": "São Lourenço do Piauí",
+      "headline": "Adutoras no Piauí recebem mais de 40 milhões em investimentos para ampliar abastecimento",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Sul do Piauí",
+      "headline": "Instituto Nacional de Meteorologia emite alerta de onda de calor em 11 cidades do Sul do Piauí",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Relatório da Secretaria Municipal de Meio Ambiente aponta expansão de aguapés no Rio Poti",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Zona Sul de Teresina",
+      "headline": "Águas de Teresina realiza manutenção elétrica e suspende abastecimento na zona Sul",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Teresina",
+      "headline": "Governo brasileiro articula envio de carta à ONU em defesa de Cuba",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Teresina",
+      "headline": "Banco Central atualiza regras do Pix para crédito e cobranças híbridas",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Sindicato dos Lojistas detalha funcionamento do comércio para o Réveillon",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Teresina",
+      "headline": "Psicóloga Wellina Gondim falece em Teresina após luta de sete anos contra o câncer",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Parnaíba",
+      "headline": "Adolescentes se apresentam à polícia em Parnaíba e admitem morte de padrasto",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina",
+      "headline": "Justiça decreta prisão preventiva de empresária investigada por desacato e abandono de incapaz",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
