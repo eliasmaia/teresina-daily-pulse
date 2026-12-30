@@ -1,0 +1,109 @@
+{
+  "guid": "teresina-daily-2026-12-30",
+  "published_at": "2026-12-30T07:00:43.214570-03:00",
+  "episode_title": "Teresina Daily Pulse: Luto pela ativista Joseane Borges, operação no Rio Poti e os preparativos para o Ano Novo",
+  "mp3_filename": "teresina-daily-2026-12-30.mp3",
+  "file_size_bytes": 1213776,
+  "audio_script": "Olá, bom dia. Quarta-feira, 30 de dezembro de 2026. Você está ouvindo o Teresina Daily Pulse, o seu boletim com as principais notícias de Teresina e de todo o Piauí. Começamos esta edição com uma triste perda para o estado. Morreu nesta terça-feira, aos 43 anos, a assistente social Joseane Borges, diretora de Promoção da Cidadania LGBTQIA+ da Secretaria da Assistência Social, Trabalho e Direitos Humanos do Piauí. Ela lutava contra um câncer e deixa um legado histórico como pioneira na defesa dos direitos da população LGBTQIA+, sendo reconhecida pelo Conselho Regional de Serviço Social como a primeira mulher trans a conquistar o bacharelado em Serviço Social no estado e fundadora do Grupo Piauiense de Transexuais e Travestis. Em Teresina, a Secretaria Municipal de Meio Ambiente informou que a operação emergencial de limpeza no Rio Poti chegou ao trigésimo sétimo dia. Mesmo com a retirada de cerca de cinco mil e cem metros cúbicos de aguapés, o equivalente a trezentas e setenta caçambas, extensas áreas da vegetação ainda cobrem o trecho próximo à nova ponte da Universidade Federal do Piauí. Na saúde, a Secretaria de Estado da Saúde confirmou que o Piauí recebeu quatrocentas novas doses da vacina contra a Mpox. O estado registra quarenta e cinco casos positivos da doença em 2026, sendo trinta e oito deles apenas em Teresina. As doses serão encaminhadas ao Centro de Referência para Imunobiológicos Especiais. Pela cidade, a segurança pública registrou a prisão de cinco homens no Centro de Teresina. Eles são suspeitos de integrar um esquema de fraude com notas fiscais falsas para obtenção de materiais elétricos. Com o grupo, a polícia apreendeu fios de cobre, celulares e dinheiro. Já na rodovia BR-343, entre Altos e Campo Maior, um caminhão carregado de frangos capotou na tarde de ontem. O motorista sofreu ferimentos leves e o Corpo de Bombeiros e a Polícia Rodoviária Federal atenderam a ocorrência. E em Altos, dois detentos tentaram retornar à Colônia Agrícola Major César de Oliveira portando porções de cocaína e maconha após o término da saída temporária de Natal. Eles foram encaminhados à Central de Flagrantes de Teresina. No interior do estado, a Polícia Civil fechou um bar em Capitão Gervásio Oliveira por exploração clandestina de jogos de azar, apreendendo mais de onze mil reais. Em Floriano, um assalto a uma panificadora terminou em troca de tiros com a Polícia Militar; um dos suspeitos morreu no confronto e o pai dele foi preso horas depois. No serviço público, a Prefeitura de Bonfim do Piauí abriu edital de concurso público com quarenta e duas vagas imediatas, com inscrições pelo site da Universidade Federal do Piauí. E com a proximidade do Ano Novo, o Sindicato dos Lojistas informou que o comércio de Teresina funcionará normalmente nesta quinta-feira, véspera de feriado. No esporte, o Atlético Piauiense realizou o último treino no Centro de Treinamento na Estaca Zero antes do amistoso contra o River, que acontece hoje. O confronto serve de preparação final para a estreia na Copa do Brasil no início de janeiro. Por fim, para quem sonha grande, o prêmio da Mega da Virada chega a um bilhão de reais e o sorteio acontece nesta sexta-feira em São Paulo. Continue com a nossa programação. Tenham todos uma excelente quarta-feira.",
+  "segments": [
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Joseane Borges, referência na luta trans no Piauí, morre aos 43 anos",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Infraestrutura",
+      "location": "Teresina",
+      "headline": "Após retirada de 5 mil metros cúbicos, aguapés ainda cobrem trecho do Rio Poti",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Teresina",
+      "headline": "Piauí confirma 45 casos de Mpox e recebe novo lote com 400 doses de vacina",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Centro de Teresina",
+      "headline": "Cinco homens são presos suspeitos de aplicar golpe com notas fiscais falsas",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Picos",
+      "headline": "Prêmio de R$ 1 bilhão da Mega da Virada desperta sonhos e movimenta apostas",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Esporte",
+      "location": "Teresina",
+      "headline": "Atlético Piauiense realiza último ajuste antes de amistoso preparatório contra o River",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Altos",
+      "headline": "Detentos são flagrados tentando retornar à Colônia Agrícola Major César com drogas",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Bonfim do Piauí",
+      "headline": "Prefeitura de Bonfim do Piauí lança edital de concurso público com 42 vagas",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Sindilojas divulga horários de funcionamento do comércio e serviços para o Réveillon",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Capitão Gervásio Oliveira",
+      "headline": "Polícia Civil suspende atividades de bar que explorava jogos de azar clandestinos",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Altos e Campo Maior",
+      "headline": "Caminhão carregado de frangos capota na BR-343 e deixa trânsito parcialmente interditado",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Floriano",
+      "headline": "Confronto policial após assalto a panificadora resulta em morte e prisão em Floriano",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
