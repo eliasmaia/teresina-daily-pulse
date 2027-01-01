@@ -1,0 +1,92 @@
+{
+  "guid": "teresina-daily-2027-01-01",
+  "published_at": "2027-01-01T07:00:40.165778-03:00",
+  "episode_title": "Teresina Daily Pulse: Sexta-feira, 1 de janeiro de 2027",
+  "mp3_filename": "teresina-daily-2027-01-01.mp3",
+  "file_size_bytes": 1190304,
+  "audio_script": "Bom dia. Começa agora o Teresina Daily Pulse nesta sexta-feira, 1 de janeiro de 2027. Vamos aos principais fatos que movimentam o Piauí nesta virada de ano. O ano de 2026 ficou marcado por grandes desafios no estado, como os temporais intensos registrados desde o mês de março, quando comunidades ficaram isoladas e o transbordamento do Rio Gurguéia levou água até a BR-135, além de episódios policiais e de segurança acompanhados pela TV Cidade Verde e pelo portal Cidadeverde.com. Nas ruas de Teresina, a chegada de 2027 traz um forte sentimento de renovação. Entre os moradores, os principais desejos para o novo ciclo concentram-se em paz e saúde. Na administração pública, o Governo do Piauí determinou a exoneração de todos os ocupantes de cargos comissionados e a dispensa dos servidores que exercem funções de confiança, conforme decreto publicado no Diário Oficial do Estado. A medida é um procedimento administrativo padrão no encerramento de gestões. Em carta divulgada nas redes sociais, o governador reeleito Rafael Fonteles comentou o convite do presidente Luiz Inácio Lula da Silva para assumir o Ministério da Educação, destacando a parceria com o vice-governador eleito Washington Bandeira e a ampliação dos investimentos federais no Piauí. No trânsito da capital, um acidente registrado na Avenida Doutor Josué Mourão Santos, no bairro Pedra Mole, zona Leste de Teresina, terminou com a morte de um motociclista de 56 anos identificado como Francisco Martins, após uma colisão com um carro que realizava uma conversão. E nas obras de mobilidade urbana, o Departamento Nacional de Infraestrutura de Transportes informou que a conclusão do elevado do Dirceu, na BR-343, zona Sudeste de Teresina, segue dependendo da remoção de postes e de intervenções na rede elétrica por parte da Equatorial Piauí. No interior do estado, um homem foi preso na localidade Joaquim Pequeno, zona rural de Campinas do Piauí, suspeito de agredir o próprio tio com golpes de pedra na cabeça e fugir levando a motocicleta da vítima. Em Angical do Piauí, o prefeito Bruno Neto, que trata uma leucemia, relatou em publicação nas redes sociais que passou o Natal, o aniversário do filho e o Réveillon internado, fazendo uma reflexão sobre a valorização da saúde e da convivência familiar. Em Alegrete do Piauí, a prefeitura cancelou a festa de Réveillon em sinal de luto e respeito à família após o falecimento do jovem Francisco Josué Oliveira dos Anjos, filho da vereadora Caitana Oliveira. No esporte e nas histórias inspiradoras, o piauiense Zael Valentim participou da Corrida Internacional de São Silvestre em São Paulo para realizar o sonho do pai falecido e aproveitou o percurso para pedir a namorada Marta Aline em casamento. Em Teresina, o aposentado Antônio Luldes, de 66 anos, manteve a tradição de apostar na Mega da Virada em busca do prêmio milionário para finalmente comprar a casa própria e dar mais conforto à família. E na educação, duas estudantes de oito anos de uma escola pública de Francinópolis transformaram experiências vividas em sala de aula em seus primeiros livros, incentivadas por um projeto literário guiado pela professora Luiza Maria Marques. O Teresina Daily Pulse de hoje encerra aqui. Tenham todos uma excelente sexta-feira e um ótimo ano novo.",
+  "segments": [
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Retrospectiva 2026 e Desejos para 2027",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Política",
+      "location": "Teresina",
+      "headline": "Governo do Piauí exonera comissionados e Rafael Fonteles fala sobre convite do MEC",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Pedra Mole, Teresina",
+      "headline": "Motociclista de 56 anos morre após colisão na zona Leste",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Infraestrutura",
+      "location": "Dirceu, Teresina",
+      "headline": "Entrega do elevado do Dirceu depende de postes da Equatorial, diz DNIT",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Campinas do Piauí",
+      "headline": "Homem é preso suspeito de agredir tio com pedradas e roubar moto",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Angical do Piauí",
+      "headline": "Prefeito Bruno Neto relata internação durante festas de fim de ano em tratamento contra leucemia",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Esporte",
+      "location": "São Paulo / Teresina",
+      "headline": "Corredor piauiense homenageia pai na São Silvestre e pede namorada em casamento",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Teresina",
+      "headline": "Aposentado aposta na Mega da Virada há 20 anos em busca da casa própria",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Alegrete do Piauí",
+      "headline": "Prefeitura cancela festa de Réveillon após morte de jovem",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Francinópolis",
+      "headline": "Estudantes de 8 anos de escola pública transformam vivências em livros",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
