@@ -1,0 +1,108 @@
+{
+  "guid": "teresina-daily-2027-01-02",
+  "published_at": "2027-01-02T07:00:37.280911-03:00",
+  "episode_title": "Teresina Daily Pulse: Mega da Virada premia piauienses, primeiro bebê de 2027 e alerta de temporais",
+  "mp3_filename": "teresina-daily-2027-01-02.mp3",
+  "file_size_bytes": 1550448,
+  "audio_script": "Olá, bom dia. Você está ouvindo o Teresina Daily Pulse neste sábado, 2 de janeiro de 2027. Vamos aos principais destaques que movimentam o Piauí neste início de ano. Começamos com a sorte grande da virada. Oito apostas feitas no Piauí acertaram cinco dos seis números da Mega da Virada no sorteio realizado nesta sexta-feira. Os bilhetes premiados na faixa da quina saíram para as cidades de Floriano, São João do Piauí e Teresina. O maior valor no estado foi conquistado por um bolão dividido em cem cotas, feito em uma casa lotérica no bairro Satélite, na zona Leste de Teresina, que faturou mais de cento e um mil reais. Outras seiscentas e quatorze apostas piauienses acertaram a quadra. Em maternidades, 2027 começou com muita emoção. Joaquim Silfan foi o primeiro bebê a nascer na Nova Maternidade Dona Evangelina Rosa, em Teresina. O parto aconteceu às zero hora e três minutos desta sexta-feira, por meio de uma cesariana de urgência. A mãe, Kercia Damasceno de Sousa, é moradora de São João da Fronteira e foi transferida para a unidade após desenvolver pré-eclâmpsia. O pequeno nasceu com dois quilos e quatrocentos gramas. Na economia e nos investimentos, uma piauiense que mora no Arizona, nos Estados Unidos, relatou à TV Cidade Verde ter investido cem mil dólares, o equivalente a cerca de quinhentos e cinquenta mil reais, na empresa DF Trader, e agora cobra a devolução dos valores após receber rendimentos iniciais. Já no cenário epidemiológico, o Piauí encerrou 2026 com cinquenta e um casos positivos de Mpox e setenta e sete suspeitas, conforme dados do painel da Secretaria de Estado da Saúde. A maioria das confirmações se concentra em Teresina, com quarenta e quatro casos. Parnaíba, Colônia do Piauí, Oeiras, Canto do Buriti e Altos também registraram ocorrências. Na segurança pública em Teresina, dois homens foram detidos pela Polícia Militar na madrugada de sexta-feira após uma perseguição no bairro Buenos Aires, na zona Norte. Com a dupla, equipes do Batalhão de Rondas Ostensivas de Natureza Especial apreenderam uma pistola com numeração suprimida, um carregador e quatorze munições, após denúncias de disparos de arma de fogo na região da Vila Pantanal. No litoral piauiense, a Polícia Militar prendeu um casal durante a Operação Réveillon em Cajueiro da Praia. Na ação, foram apreendidos dezessete sacos de maconha, dois tabletes de crack, quinze invólucros de ecstasy e dinheiro em espécie, após denúncia anônima sobre tráfico em uma residência. Ainda no litoral, em Luís Correia, uma pessoa morreu carbonizada na noite de quinta-feira após o carro em que estava colidir contra um poste na rodovia estadual cento e dezesseis. Segundo o Corpo de Bombeiros Militar do Piauí, o fogo foi causado por fios de alta tensão energizados que caíram sobre o automóvel. Em outro desdobramento policial, a Polícia Militar prendeu em Teresina um homem suspeito de envolvimento no latrocínio de Jerônimo de Sousa Fonseca, encontrado carbonizado no norte do estado. O suspeito estava com os cartões bancários e senhas da vítima e confessou participação. No campo da infraestrutura e telecomunicações, o Ministério das Comunicações informou que trinta e quatro dos duzentos e vinte e quatro municípios piauienses já contam com a faixa liberada para a tecnologia cinco G. Além disso, o Departamento Nacional de Infraestrutura de Transportes prevê para 2027 a continuidade de grandes obras, como o Contorno Rodoviário de Teresina na rodovia federal trezentos e quarenta e três, que inclui duplicações e a construção de uma nova ponte com investimento de cerca de cento e cinquenta milhões de reais. Para os próximos dias, atenção ao tempo. A Defesa Civil do Piauí emitiu alerta para uma sequência vigorosa de temporais entre domingo e quarta-feira, com condições favoráveis a chuvas intensas em várias regiões do estado. Por fim, para quem busca qualidade de vida neste início de ano, profissionais de saúde lembram a importância de estabelecer metas realistas para melhorar a alimentação, o sono, a prática de exercícios e a saúde mental ao longo de 2027. Continue acompanhando a nossa programação local. Tenha um excelente sábado.",
+  "segments": [
+    {
+      "category": "Cidade",
+      "location": "Teresina, Floriano e São João do Piauí",
+      "headline": "Oito apostas feitas no Piauí acertam a quina da Mega da Virada",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Nova Maternidade Dona Evangelina Rosa, Teresina",
+      "headline": "Primeiro bebê de 2027 no Piauí nasce três minutos após a virada do ano",
+      "sources": [
+        "Cidade Verde",
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Economia",
+      "location": "Arizona, Estados Unidos e Teresina",
+      "headline": "Piauiense relata investimento de cem mil dólares em empresa de trading e cobra ressarcimento",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Teresina e interior do Piauí",
+      "headline": "Secretaria de Estado da Saúde registra cinquenta e um casos de Mpox no Piauí ao longo de 2026",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Bairro Buenos Aires, zona Norte de Teresina",
+      "headline": "Dupla é detida pela Polícia Militar com arma municiada após perseguição em Teresina",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Infraestrutura",
+      "location": "Teresina e interior do Piauí",
+      "headline": "Ministério das Comunicações aponta expansão do sinal 5G para trinta e quatro municípios piauienses",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Cajueiro da Praia",
+      "headline": "Casal é preso com drogas durante Operação Réveillon no litoral do Piauí",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Infraestrutura",
+      "location": "Teresina",
+      "headline": "Departamento Nacional de Infraestrutura de Transportes projeta novas obras rodoviárias para 2027",
+      "sources": [
+        "Cidade Verde"
+      ]
+    },
+    {
+      "category": "Cidade",
+      "location": "Piauí",
+      "headline": "Defesa Civil emite alerta para sequência de temporais entre domingo e quarta-feira",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Luís Correia",
+      "headline": "Motorista morre carbonizado após colisão com poste e incêndio em veículo no litoral",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Saúde",
+      "location": "Piauí",
+      "headline": "Especialistas divulgam recomendações para adoção de hábitos saudáveis em 2027",
+      "sources": [
+        "G1 Piauí"
+      ]
+    },
+    {
+      "category": "Segurança",
+      "location": "Teresina",
+      "headline": "Polícia Militar prende suspeito com cartões e senhas de homem encontrado morto no estado",
+      "sources": [
+        "G1 Piauí"
+      ]
+    }
+  ]
+}
